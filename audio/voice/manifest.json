@@ -1,0 +1,8537 @@
+{
+ "version": 1,
+ "lines": {
+  "narrator_1ubedy6": {
+   "s": 6.766,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1u5q27c": {
+   "s": 11.05,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "mercy_afuaq4": {
+   "s": 5.747,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "elias_1v4cgae": {
+   "s": 7.288,
+   "v": "49eb7d20bc7e4f5c817cb5872fa957e5"
+  },
+  "mercy_kgp9h0": {
+   "s": 7.549,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "elias_ybqwmx": {
+   "s": 8.542,
+   "v": "49eb7d20bc7e4f5c817cb5872fa957e5"
+  },
+  "mercy_r0itu0": {
+   "s": 2.873,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mose1_7gv2nf": {
+   "s": 4.911,
+   "v": "c250136a9ec74cc0b799be54664a83f2"
+  },
+  "mose1_sh9crd": {
+   "s": 1.254,
+   "v": "c250136a9ec74cc0b799be54664a83f2"
+  },
+  "mose1_cyserd": {
+   "s": 5.146,
+   "v": "c250136a9ec74cc0b799be54664a83f2"
+  },
+  "mose1_pseu77": {
+   "s": 3.709,
+   "v": "c250136a9ec74cc0b799be54664a83f2"
+  },
+  "mose1_5hbj92": {
+   "s": 4.598,
+   "v": "c250136a9ec74cc0b799be54664a83f2"
+  },
+  "mose1_1ao4i0r": {
+   "s": 4.467,
+   "v": "c250136a9ec74cc0b799be54664a83f2"
+  },
+  "mose1_1651aua": {
+   "s": 0.914,
+   "v": "c250136a9ec74cc0b799be54664a83f2"
+  },
+  "mose1_1g9xu8p": {
+   "s": 2.09,
+   "v": "c250136a9ec74cc0b799be54664a83f2"
+  },
+  "mose1_1iz3jh8": {
+   "s": 3.448,
+   "v": "c250136a9ec74cc0b799be54664a83f2"
+  },
+  "mose1_c3mzc1": {
+   "s": 3.657,
+   "v": "c250136a9ec74cc0b799be54664a83f2"
+  },
+  "mose1_1ck99bz": {
+   "s": 1.541,
+   "v": "c250136a9ec74cc0b799be54664a83f2"
+  },
+  "mose1_1padsg8": {
+   "s": 3.788,
+   "v": "c250136a9ec74cc0b799be54664a83f2"
+  },
+  "mose1_11r6qy5": {
+   "s": 4.101,
+   "v": "c250136a9ec74cc0b799be54664a83f2"
+  },
+  "mose1_1rtrfb": {
+   "s": 1.646,
+   "v": "c250136a9ec74cc0b799be54664a83f2"
+  },
+  "narrator_1kyi76y": {
+   "s": 12.774,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_p8slel": {
+   "s": 8.255,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_g4oaap": {
+   "s": 5.799,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_18luk22": {
+   "s": 10.318,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_hkdie1": {
+   "s": 13.584,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_sh7k18": {
+   "s": 5.747,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_btbyck": {
+   "s": 12.173,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_pr78e6": {
+   "s": 7.184,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_8rjdej": {
+   "s": 6.243,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1rpm4me": {
+   "s": 8.699,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_14gs4r3": {
+   "s": 4.859,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_97qj8": {
+   "s": 4.493,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1hu8anr": {
+   "s": 7.68,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_60mthv": {
+   "s": 6.322,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_9imif5": {
+   "s": 7.654,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "mercy_em5wxd": {
+   "s": 6.008,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_rbgqug": {
+   "s": 3.422,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_339cut": {
+   "s": 5.068,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_18rxwk7": {
+   "s": 3.082,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_1mpeoo8": {
+   "s": 3.918,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_j54wu0": {
+   "s": 4.023,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_q7wp9s": {
+   "s": 1.123,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_1ru6ygu": {
+   "s": 4.441,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_1in91ct": {
+   "s": 1.698,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_1rply2f": {
+   "s": 1.802,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_5pfoqs": {
+   "s": 0.81,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_1l67qqc": {
+   "s": 5.198,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_47almp": {
+   "s": 5.93,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_8rcmy3": {
+   "s": 3.422,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_8o7bhr": {
+   "s": 3.239,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_10wt2x9": {
+   "s": 1.672,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_unz9i2": {
+   "s": 3.5,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_1it8xo7": {
+   "s": 1.829,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_mjsenq": {
+   "s": 2.586,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_9i4mcz": {
+   "s": 1.62,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_frfvt9": {
+   "s": 0.888,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_xyrde2": {
+   "s": 4.31,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_1rvn98v": {
+   "s": 2.194,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_1mmkmxz": {
+   "s": 3.187,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_1mgsit7": {
+   "s": 2.743,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_djuo8j": {
+   "s": 4.807,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_1950vp2": {
+   "s": 3.527,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_1f8ec80": {
+   "s": 3.631,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_1tq5ynk": {
+   "s": 1.907,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "elias_1z0fl5r": {
+   "s": 5.799,
+   "v": "49eb7d20bc7e4f5c817cb5872fa957e5"
+  },
+  "elias_nr8u20": {
+   "s": 4.937,
+   "v": "49eb7d20bc7e4f5c817cb5872fa957e5"
+  },
+  "elias_dbz3bg": {
+   "s": 4.702,
+   "v": "49eb7d20bc7e4f5c817cb5872fa957e5"
+  },
+  "elias_fafsrf": {
+   "s": 6.139,
+   "v": "49eb7d20bc7e4f5c817cb5872fa957e5"
+  },
+  "elias_1hpxmjs": {
+   "s": 5.878,
+   "v": "49eb7d20bc7e4f5c817cb5872fa957e5"
+  },
+  "elias_8vdun1": {
+   "s": 10.214,
+   "v": "49eb7d20bc7e4f5c817cb5872fa957e5"
+  },
+  "elias_1npfwhv": {
+   "s": 9.378,
+   "v": "49eb7d20bc7e4f5c817cb5872fa957e5"
+  },
+  "elias_gfei9z": {
+   "s": 7.784,
+   "v": "49eb7d20bc7e4f5c817cb5872fa957e5"
+  },
+  "elias_ykycxi": {
+   "s": 4.415,
+   "v": "49eb7d20bc7e4f5c817cb5872fa957e5"
+  },
+  "elias_1we2dgj": {
+   "s": 5.799,
+   "v": "49eb7d20bc7e4f5c817cb5872fa957e5"
+  },
+  "elias_b1yo4h": {
+   "s": 1.829,
+   "v": "49eb7d20bc7e4f5c817cb5872fa957e5"
+  },
+  "elias_a6azy5": {
+   "s": 10.136,
+   "v": "49eb7d20bc7e4f5c817cb5872fa957e5"
+  },
+  "elias_1h4euvo": {
+   "s": 6.557,
+   "v": "49eb7d20bc7e4f5c817cb5872fa957e5"
+  },
+  "elias_jwebnl": {
+   "s": 3.605,
+   "v": "49eb7d20bc7e4f5c817cb5872fa957e5"
+  },
+  "elias_ofq5lg": {
+   "s": 4.754,
+   "v": "49eb7d20bc7e4f5c817cb5872fa957e5"
+  },
+  "elias_3ahjk7": {
+   "s": 6.504,
+   "v": "49eb7d20bc7e4f5c817cb5872fa957e5"
+  },
+  "elias_1wz8xru": {
+   "s": 5.303,
+   "v": "49eb7d20bc7e4f5c817cb5872fa957e5"
+  },
+  "elias_11p1cn8": {
+   "s": 9.247,
+   "v": "49eb7d20bc7e4f5c817cb5872fa957e5"
+  },
+  "elias_znehvy": {
+   "s": 2.247,
+   "v": "49eb7d20bc7e4f5c817cb5872fa957e5"
+  },
+  "elias_91zem6": {
+   "s": 4.336,
+   "v": "49eb7d20bc7e4f5c817cb5872fa957e5"
+  },
+  "elias_vgd8xz": {
+   "s": 1.593,
+   "v": "49eb7d20bc7e4f5c817cb5872fa957e5"
+  },
+  "elias_18xwxpj": {
+   "s": 3.422,
+   "v": "49eb7d20bc7e4f5c817cb5872fa957e5"
+  },
+  "elias_18psv70": {
+   "s": 2.821,
+   "v": "49eb7d20bc7e4f5c817cb5872fa957e5"
+  },
+  "elias_163voij": {
+   "s": 5.042,
+   "v": "49eb7d20bc7e4f5c817cb5872fa957e5"
+  },
+  "hero_girl_pa7jwu": {
+   "s": 2.769,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1xu08ub": {
+   "s": 1.698,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_19vwhfc": {
+   "s": 1.071,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_ztufu6": {
+   "s": 1.358,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1fz2mh3": {
+   "s": 1.776,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1ybe03r": {
+   "s": 2.429,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_16befe9": {
+   "s": 1.829,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_h1j7yp": {
+   "s": 1.646,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1ij51z8": {
+   "s": 1.907,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_8adrn3": {
+   "s": 2.664,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1q1wq8w": {
+   "s": 3.135,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_trd80": {
+   "s": 2.638,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_11aoxrx": {
+   "s": 1.437,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1xz2tve": {
+   "s": 0.705,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_rz0azr": {
+   "s": 1.149,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1h7fn1d": {
+   "s": 2.9,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_cquew7": {
+   "s": 2.508,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_65ymv7": {
+   "s": 1.306,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1fj0rlt": {
+   "s": 1.829,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1so3thn": {
+   "s": 1.358,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1cshabh": {
+   "s": 3.318,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_vn5enw": {
+   "s": 1.907,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_mw98ki": {
+   "s": 1.332,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1u0s5r": {
+   "s": 1.306,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_k7dcv4": {
+   "s": 2.168,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_fozrug": {
+   "s": 1.567,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_138rybk": {
+   "s": 4.336,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_sss69l": {
+   "s": 1.045,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1emo43s": {
+   "s": 1.071,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1bp153q": {
+   "s": 1.567,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1ohbn8j": {
+   "s": 2.142,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_p89p68": {
+   "s": 2.717,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_zzvyci": {
+   "s": 1.306,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_bb1fvg": {
+   "s": 1.959,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_tbjl6d": {
+   "s": 1.62,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_m3wfve": {
+   "s": 0.836,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1l4bx1g": {
+   "s": 1.855,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1x387x2": {
+   "s": 1.176,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_k1pq2p": {
+   "s": 1.802,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_n1khxi": {
+   "s": 3.814,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1cfhky5": {
+   "s": 1.515,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1g9v2bk": {
+   "s": 1.698,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_w6uav4": {
+   "s": 1.515,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_qt223q": {
+   "s": 2.038,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_rq5ayb": {
+   "s": 3.239,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_19esmuh": {
+   "s": 1.228,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_11jx9c2": {
+   "s": 1.306,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_3753i4": {
+   "s": 1.541,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1f6uqqq": {
+   "s": 0.94,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_yf9349": {
+   "s": 1.515,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_iw6d5": {
+   "s": 1.672,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1aohntt": {
+   "s": 2.011,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1ns30l2": {
+   "s": 1.593,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1w2kg0n": {
+   "s": 1.489,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_kr5r2z": {
+   "s": 1.62,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_y8p0uw": {
+   "s": 1.672,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1q3pdu6": {
+   "s": 1.411,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1gi3lxs": {
+   "s": 1.097,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_114uduu": {
+   "s": 1.228,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1ndinlr": {
+   "s": 1.097,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1k6l9yk": {
+   "s": 1.437,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_161wvum": {
+   "s": 0.888,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_6l6e4k": {
+   "s": 0.993,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1j4utdb": {
+   "s": 1.306,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1lldfcm": {
+   "s": 1.097,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "c01_blackbeard_1xo9vmn": {
+   "s": 6.583,
+   "v": "f09bb6b7e2404b39849082708a3d0b75"
+  },
+  "c01_blackbeard_j738jm": {
+   "s": 11.938,
+   "v": "f09bb6b7e2404b39849082708a3d0b75"
+  },
+  "c01_blackbeard_6k69a7": {
+   "s": 9.3,
+   "v": "f09bb6b7e2404b39849082708a3d0b75"
+  },
+  "c01_blackbeard_1o3cdlr": {
+   "s": 5.538,
+   "v": "f09bb6b7e2404b39849082708a3d0b75"
+  },
+  "c01_blackbeard_11d6o2p": {
+   "s": 10.031,
+   "v": "f09bb6b7e2404b39849082708a3d0b75"
+  },
+  "c01_blackbeard_3agdq0": {
+   "s": 7.158,
+   "v": "f09bb6b7e2404b39849082708a3d0b75"
+  },
+  "c01_blackbeard_16120ix": {
+   "s": 10.945,
+   "v": "f09bb6b7e2404b39849082708a3d0b75"
+  },
+  "c01_blackbeard_lasdv3": {
+   "s": 5.538,
+   "v": "f09bb6b7e2404b39849082708a3d0b75"
+  },
+  "c01_blackbeard_jlwwm9": {
+   "s": 6.348,
+   "v": "f09bb6b7e2404b39849082708a3d0b75"
+  },
+  "c01_blackbeard_1qxtl92": {
+   "s": 6.139,
+   "v": "f09bb6b7e2404b39849082708a3d0b75"
+  },
+  "c01_blackbeard_ewf0nw": {
+   "s": 5.721,
+   "v": "f09bb6b7e2404b39849082708a3d0b75"
+  },
+  "c01_blackbeard_1jnmszv": {
+   "s": 6.191,
+   "v": "f09bb6b7e2404b39849082708a3d0b75"
+  },
+  "elder1_hqaip3": {
+   "s": 5.068,
+   "v": "88db76d4fab54ed494ce4da746d1027f"
+  },
+  "elder1_r18e44": {
+   "s": 7.654,
+   "v": "88db76d4fab54ed494ce4da746d1027f"
+  },
+  "elder1_1bnqqr8": {
+   "s": 6.766,
+   "v": "88db76d4fab54ed494ce4da746d1027f"
+  },
+  "elder1_5yovon": {
+   "s": 8.202,
+   "v": "88db76d4fab54ed494ce4da746d1027f"
+  },
+  "elder1_17eca2b": {
+   "s": 5.172,
+   "v": "88db76d4fab54ed494ce4da746d1027f"
+  },
+  "elder1_1wvtpyb": {
+   "s": 9.169,
+   "v": "88db76d4fab54ed494ce4da746d1027f"
+  },
+  "elder1_12uhzjd": {
+   "s": 7.889,
+   "v": "88db76d4fab54ed494ce4da746d1027f"
+  },
+  "c01_hobb_p1a3q6": {
+   "s": 4.049,
+   "v": "f663fef9788d4ac0a6bfe36f1b3c871f"
+  },
+  "c01_hobb_4pw4ni": {
+   "s": 8.02,
+   "v": "f663fef9788d4ac0a6bfe36f1b3c871f"
+  },
+  "c01_hobb_1m1jjiz": {
+   "s": 5.381,
+   "v": "f663fef9788d4ac0a6bfe36f1b3c871f"
+  },
+  "c01_hobb_1113ohk": {
+   "s": 2.508,
+   "v": "f663fef9788d4ac0a6bfe36f1b3c871f"
+  },
+  "c01_hobb_f4iwp3": {
+   "s": 4.049,
+   "v": "f663fef9788d4ac0a6bfe36f1b3c871f"
+  },
+  "c11_danny_17be5w9": {
+   "s": 3.657,
+   "v": "f663fef9788d4ac0a6bfe36f1b3c871f"
+  },
+  "c11_danny_1dk2tja": {
+   "s": 4.937,
+   "v": "f663fef9788d4ac0a6bfe36f1b3c871f"
+  },
+  "c11_danny_1q9c72n": {
+   "s": 2.847,
+   "v": "f663fef9788d4ac0a6bfe36f1b3c871f"
+  },
+  "c11_danny_1rjic0i": {
+   "s": 7.001,
+   "v": "f663fef9788d4ac0a6bfe36f1b3c871f"
+  },
+  "c11_danny_190559j": {
+   "s": 3.918,
+   "v": "f663fef9788d4ac0a6bfe36f1b3c871f"
+  },
+  "c11_danny_5gsb2d": {
+   "s": 2.299,
+   "v": "f663fef9788d4ac0a6bfe36f1b3c871f"
+  },
+  "c11_danny_1xwqkcb": {
+   "s": 3.579,
+   "v": "f663fef9788d4ac0a6bfe36f1b3c871f"
+  },
+  "c11_danny_1vk7ikt": {
+   "s": 1.593,
+   "v": "f663fef9788d4ac0a6bfe36f1b3c871f"
+  },
+  "c11_danny_nq7mp3": {
+   "s": 0.914,
+   "v": "f663fef9788d4ac0a6bfe36f1b3c871f"
+  },
+  "c11_danny_1pw4utn": {
+   "s": 4.441,
+   "v": "f663fef9788d4ac0a6bfe36f1b3c871f"
+  },
+  "c11_danny_a2zc8g": {
+   "s": 2.586,
+   "v": "f663fef9788d4ac0a6bfe36f1b3c871f"
+  },
+  "hero_boy_1c35xom": {
+   "s": 2.09,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_qhk17v": {
+   "s": 1.489,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1jigpsg": {
+   "s": 0.914,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_hktjdy": {
+   "s": 1.097,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_awly5r": {
+   "s": 1.437,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1sf3ckv": {
+   "s": 2.038,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_2xqjh5": {
+   "s": 1.437,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_7qd93t": {
+   "s": 1.332,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_jtaeuk": {
+   "s": 1.62,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1fk68d3": {
+   "s": 2.325,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1fzfyqg": {
+   "s": 2.638,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1mcr1fs": {
+   "s": 2.116,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_173er9h": {
+   "s": 1.202,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_x2dgo2": {
+   "s": 0.601,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1vnmlov": {
+   "s": 0.967,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_to3yt5": {
+   "s": 2.377,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_19yp3xb": {
+   "s": 2.09,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_178qf63": {
+   "s": 1.071,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_7i13zd": {
+   "s": 1.437,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_we5mdf": {
+   "s": 1.097,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_sxj2vp": {
+   "s": 2.821,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1nw8jbo": {
+   "s": 1.515,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_hn9bwa": {
+   "s": 1.097,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_idwkkn": {
+   "s": 1.019,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_13x0jq0": {
+   "s": 1.776,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_my3fe8": {
+   "s": 1.202,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1cz6kg8": {
+   "s": 3.579,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_8eo41": {
+   "s": 0.836,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1ybp6ao": {
+   "s": 0.914,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_19c98zi": {
+   "s": 1.332,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1wcxw63": {
+   "s": 1.776,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1knp3uw": {
+   "s": 2.194,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_16ppox6": {
+   "s": 1.071,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1jnv8no": {
+   "s": 1.672,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1af2uod": {
+   "s": 1.358,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1gh92f6": {
+   "s": 0.653,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_vwtc1o": {
+   "s": 1.489,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_sj8kb2": {
+   "s": 1.176,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_165peux": {
+   "s": 1.437,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1bn3f6m": {
+   "s": 3.082,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_x8ar9x": {
+   "s": 1.254,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_qp6t2g": {
+   "s": 1.463,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1r3sj5k": {
+   "s": 1.097,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_14ic7by": {
+   "s": 1.776,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_lkbbmj": {
+   "s": 2.769,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_mask0x": {
+   "s": 0.993,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_kdj3qi": {
+   "s": 1.123,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_6hplys": {
+   "s": 1.358,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_l6tray": {
+   "s": 0.836,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1n4ce1t": {
+   "s": 1.306,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1mktwbl": {
+   "s": 1.463,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_6hyijt": {
+   "s": 1.933,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_134pbha": {
+   "s": 1.463,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_iwali7": {
+   "s": 1.384,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_156y59f": {
+   "s": 1.28,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1hdum1c": {
+   "s": 1.541,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_ami84m": {
+   "s": 1.228,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_15ic9zs": {
+   "s": 0.94,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_ff29bi": {
+   "s": 1.019,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_fahgd3": {
+   "s": 0.967,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_359u3o": {
+   "s": 1.123,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_gkf5d2": {
+   "s": 0.784,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_rl4olo": {
+   "s": 0.836,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_r1y4p3": {
+   "s": 1.071,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_vuzkz2": {
+   "s": 0.967,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "stroud1_1vshbxl": {
+   "s": 6.426,
+   "v": "fbc1029c018041d4b17f2c1e57222dff"
+  },
+  "stroud1_jjk4ie": {
+   "s": 8.02,
+   "v": "fbc1029c018041d4b17f2c1e57222dff"
+  },
+  "stroud1_4bn4ht": {
+   "s": 5.329,
+   "v": "fbc1029c018041d4b17f2c1e57222dff"
+  },
+  "stroud1_1i8gdg8": {
+   "s": 7.184,
+   "v": "fbc1029c018041d4b17f2c1e57222dff"
+  },
+  "stroud1_1af63cf": {
+   "s": 6.322,
+   "v": "fbc1029c018041d4b17f2c1e57222dff"
+  },
+  "stroud1_kr7liv": {
+   "s": 4.441,
+   "v": "fbc1029c018041d4b17f2c1e57222dff"
+  },
+  "c01_maynard_8m1g6m": {
+   "s": 5.016,
+   "v": "9a3a69c63dbc4774ac41b03945229dc8"
+  },
+  "c01_coy_e6fbn7": {
+   "s": 4.232,
+   "v": "8d8aec63a56c460cb7def795bdf754fa"
+  },
+  "c01_coy_6zrw63": {
+   "s": 4.18,
+   "v": "8d8aec63a56c460cb7def795bdf754fa"
+  },
+  "c01_coy_5sjjj1": {
+   "s": 2.168,
+   "v": "8d8aec63a56c460cb7def795bdf754fa"
+  },
+  "c01_coy_1gkfd0a": {
+   "s": 4.441,
+   "v": "8d8aec63a56c460cb7def795bdf754fa"
+  },
+  "c01_coy_7bdqyu": {
+   "s": 2.299,
+   "v": "8d8aec63a56c460cb7def795bdf754fa"
+  },
+  "mercy_bo3d4s": {
+   "s": 7.837,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_167ivp6": {
+   "s": 3.5,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_91923i": {
+   "s": 3.971,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_1if0tp0": {
+   "s": 0.81,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_zomu58": {
+   "s": 3.239,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_2ifdgn": {
+   "s": 5.303,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_iadluy": {
+   "s": 5.303,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_9mdbyu": {
+   "s": 3.709,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_arw7nv": {
+   "s": 1.829,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_1k5y7ta": {
+   "s": 2.638,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_1aar8o2": {
+   "s": 2.456,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "mercy_4v47i5": {
+   "s": 6.087,
+   "v": "15259c52cf5d41c28ea4394080e5e593"
+  },
+  "c01_pettit_1axdkav": {
+   "s": 7.915,
+   "v": "be3a29e6405b413292fe257325ef3f8e"
+  },
+  "c01_pettit_13yry6m": {
+   "s": 8.829,
+   "v": "be3a29e6405b413292fe257325ef3f8e"
+  },
+  "c01_pettit_1wofe74": {
+   "s": 4.232,
+   "v": "be3a29e6405b413292fe257325ef3f8e"
+  },
+  "c01_pettit_fahdr8": {
+   "s": 2.926,
+   "v": "be3a29e6405b413292fe257325ef3f8e"
+  },
+  "c01_pettit_kjakor": {
+   "s": 7.34,
+   "v": "be3a29e6405b413292fe257325ef3f8e"
+  },
+  "c01_pettit_1d95hcj": {
+   "s": 5.46,
+   "v": "be3a29e6405b413292fe257325ef3f8e"
+  },
+  "c01_pettit_131lygp": {
+   "s": 3.291,
+   "v": "be3a29e6405b413292fe257325ef3f8e"
+  },
+  "c01_pettit_1rt8xg5": {
+   "s": 3.971,
+   "v": "be3a29e6405b413292fe257325ef3f8e"
+  },
+  "c01_pettit_cegeri": {
+   "s": 1.489,
+   "v": "be3a29e6405b413292fe257325ef3f8e"
+  },
+  "c08_sipe_7u4x9d": {
+   "s": 4.624,
+   "v": "be3a29e6405b413292fe257325ef3f8e"
+  },
+  "c08_sipe_1lwyhvb": {
+   "s": 5.851,
+   "v": "be3a29e6405b413292fe257325ef3f8e"
+  },
+  "c08_sipe_1uc45a9": {
+   "s": 3.553,
+   "v": "be3a29e6405b413292fe257325ef3f8e"
+  },
+  "c08_sipe_1czgh2k": {
+   "s": 4.467,
+   "v": "be3a29e6405b413292fe257325ef3f8e"
+  },
+  "c08_sipe_onbwz4": {
+   "s": 4.415,
+   "v": "be3a29e6405b413292fe257325ef3f8e"
+  },
+  "c08_sipe_1qt8v7": {
+   "s": 4.362,
+   "v": "be3a29e6405b413292fe257325ef3f8e"
+  },
+  "c08_sipe_1q3cv8c": {
+   "s": 4.18,
+   "v": "be3a29e6405b413292fe257325ef3f8e"
+  },
+  "townsfolk_9ucb0g": {
+   "s": 5.407,
+   "v": "be3a29e6405b413292fe257325ef3f8e"
+  },
+  "townsfolk_1bypaym": {
+   "s": 2.508,
+   "v": "be3a29e6405b413292fe257325ef3f8e"
+  },
+  "townsfolk_bkvht6": {
+   "s": 2.351,
+   "v": "be3a29e6405b413292fe257325ef3f8e"
+  },
+  "townsfolk_q5hwom": {
+   "s": 4.049,
+   "v": "be3a29e6405b413292fe257325ef3f8e"
+  },
+  "townsfolk_1ne7l6l": {
+   "s": 2.9,
+   "v": "be3a29e6405b413292fe257325ef3f8e"
+  },
+  "townsfolk_7y583o": {
+   "s": 4.493,
+   "v": "be3a29e6405b413292fe257325ef3f8e"
+  },
+  "townsfolk_o9ala6": {
+   "s": 3.788,
+   "v": "be3a29e6405b413292fe257325ef3f8e"
+  },
+  "townsfolk_6kytth": {
+   "s": 1.567,
+   "v": "be3a29e6405b413292fe257325ef3f8e"
+  },
+  "townsfolk_rl3uko": {
+   "s": 3.161,
+   "v": "be3a29e6405b413292fe257325ef3f8e"
+  },
+  "townsfolk_symqmg": {
+   "s": 4.389,
+   "v": "be3a29e6405b413292fe257325ef3f8e"
+  },
+  "c01_abena_1jgjzsl": {
+   "s": 2.011,
+   "v": "5d3f36b4a0f84353980c15bdf186fadc"
+  },
+  "c01_abena_ct2pmd": {
+   "s": 6.165,
+   "v": "5d3f36b4a0f84353980c15bdf186fadc"
+  },
+  "c01_abena_1cqhdyg": {
+   "s": 6.74,
+   "v": "5d3f36b4a0f84353980c15bdf186fadc"
+  },
+  "c01_abena_1jmwlbs": {
+   "s": 6.191,
+   "v": "5d3f36b4a0f84353980c15bdf186fadc"
+  },
+  "c01_abena_1jlt55v": {
+   "s": 6.217,
+   "v": "5d3f36b4a0f84353980c15bdf186fadc"
+  },
+  "c01_abena_6bplfc": {
+   "s": 1.228,
+   "v": "5d3f36b4a0f84353980c15bdf186fadc"
+  },
+  "c01_abena_4o7ev5": {
+   "s": 2.717,
+   "v": "5d3f36b4a0f84353980c15bdf186fadc"
+  },
+  "c01_abena_18ilbbg": {
+   "s": 3.318,
+   "v": "5d3f36b4a0f84353980c15bdf186fadc"
+  },
+  "c01_abena_z4ibjr": {
+   "s": 4.258,
+   "v": "5d3f36b4a0f84353980c15bdf186fadc"
+  },
+  "c01_abena_1msx1bw": {
+   "s": 1.411,
+   "v": "5d3f36b4a0f84353980c15bdf186fadc"
+  },
+  "c01_abena_1b1da0s": {
+   "s": 3.187,
+   "v": "5d3f36b4a0f84353980c15bdf186fadc"
+  },
+  "c01_abena_1ml8haw": {
+   "s": 3.37,
+   "v": "5d3f36b4a0f84353980c15bdf186fadc"
+  },
+  "c01_abena_3n0tgm": {
+   "s": 5.355,
+   "v": "5d3f36b4a0f84353980c15bdf186fadc"
+  },
+  "c01_abena_1q8nnki": {
+   "s": 4.336,
+   "v": "5d3f36b4a0f84353980c15bdf186fadc"
+  },
+  "c01_abena_10k1iw7": {
+   "s": 5.46,
+   "v": "5d3f36b4a0f84353980c15bdf186fadc"
+  },
+  "c01_abena_watull": {
+   "s": 4.415,
+   "v": "5d3f36b4a0f84353980c15bdf186fadc"
+  },
+  "c01_abena_1gra401": {
+   "s": 4.284,
+   "v": "5d3f36b4a0f84353980c15bdf186fadc"
+  },
+  "c01_abena_1d5y9o2": {
+   "s": 4.78,
+   "v": "5d3f36b4a0f84353980c15bdf186fadc"
+  },
+  "c01_abena_uzfdt8": {
+   "s": 2.717,
+   "v": "5d3f36b4a0f84353980c15bdf186fadc"
+  },
+  "c01_abena_13w1mzs": {
+   "s": 5.198,
+   "v": "5d3f36b4a0f84353980c15bdf186fadc"
+  },
+  "townsfolk_f_gwr5ja": {
+   "s": 3.135,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_ufxsae": {
+   "s": 3.657,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_kzd5ei": {
+   "s": 2.612,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_1d4rbv": {
+   "s": 4.441,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_1kbqchv": {
+   "s": 2.926,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_80jr8h": {
+   "s": 1.593,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_ayjw5m": {
+   "s": 3.683,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_z468gu": {
+   "s": 1.672,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_xv0jes": {
+   "s": 3.84,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_1lsxa9o": {
+   "s": 1.672,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_1s15gn9": {
+   "s": 2.325,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_10iom28": {
+   "s": 3.318,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_1gwpcm9": {
+   "s": 3.056,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_1ex8rj7": {
+   "s": 2.873,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_1tej7kc": {
+   "s": 2.586,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_6vufh6": {
+   "s": 4.493,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_1rgys7c": {
+   "s": 2.586,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_6150tq": {
+   "s": 2.482,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_vantpm": {
+   "s": 3.161,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_13wboqz": {
+   "s": 2.247,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_1bifuzr": {
+   "s": 2.821,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_1nzddl6": {
+   "s": 1.698,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_fb1fx8": {
+   "s": 2.325,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_1tluqbg": {
+   "s": 3.318,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_12gl3j0": {
+   "s": 4.101,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_9sm4xa": {
+   "s": 4.336,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_1rcjtlk": {
+   "s": 2.116,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_snbztc": {
+   "s": 2.325,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_1o0z2es": {
+   "s": 3.448,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_gp4fl2": {
+   "s": 2.116,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_46aq7j": {
+   "s": 3.344,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_1ilnugf": {
+   "s": 4.101,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_rawj3k": {
+   "s": 2.168,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_eb96bx": {
+   "s": 2.403,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_oz9hff": {
+   "s": 3.736,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_10rcdib": {
+   "s": 1.593,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_41mtb3": {
+   "s": 4.18,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_gv1jkm": {
+   "s": 0.94,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_nri14g": {
+   "s": 3.814,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_1iwd7sw": {
+   "s": 3.239,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_rsbaqf": {
+   "s": 1.75,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_1sxovuf": {
+   "s": 3.605,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_1a3b8we": {
+   "s": 2.638,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_1t7seoe": {
+   "s": 2.325,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "townsfolk_uepbwl": {
+   "s": 1.437,
+   "v": "08b4100b4c3747fe84ed8b57d26a95ba"
+  },
+  "elder2_1wg57a8": {
+   "s": 5.669,
+   "v": "08032f52a3674456acb058484485f70f"
+  },
+  "elder2_1wj9hye": {
+   "s": 7.236,
+   "v": "08032f52a3674456acb058484485f70f"
+  },
+  "elder2_1m9xugv": {
+   "s": 7.105,
+   "v": "08032f52a3674456acb058484485f70f"
+  },
+  "elder2_szqnoa": {
+   "s": 7.941,
+   "v": "08032f52a3674456acb058484485f70f"
+  },
+  "elder2_t29j3l": {
+   "s": 4.441,
+   "v": "08032f52a3674456acb058484485f70f"
+  },
+  "elder2_1vndo7k": {
+   "s": 5.303,
+   "v": "08032f52a3674456acb058484485f70f"
+  },
+  "elder2_g7xzg4": {
+   "s": 6.766,
+   "v": "08032f52a3674456acb058484485f70f"
+  },
+  "elder2_1cxlws6": {
+   "s": 6.296,
+   "v": "08032f52a3674456acb058484485f70f"
+  },
+  "elder2_13lc6c9": {
+   "s": 4.31,
+   "v": "08032f52a3674456acb058484485f70f"
+  },
+  "elder2_gtkxqx": {
+   "s": 1.306,
+   "v": "08032f52a3674456acb058484485f70f"
+  },
+  "elder2_cttkml": {
+   "s": 2.847,
+   "v": "08032f52a3674456acb058484485f70f"
+  },
+  "elder2_fw22wg": {
+   "s": 6.922,
+   "v": "08032f52a3674456acb058484485f70f"
+  },
+  "elder2_1xitpws": {
+   "s": 3.448,
+   "v": "08032f52a3674456acb058484485f70f"
+  },
+  "townsfolk_f_p356k9": {
+   "s": 3.683,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_5dhuqs": {
+   "s": 3.109,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_ac5pci": {
+   "s": 3.004,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_8st82v": {
+   "s": 2.664,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_16kovdt": {
+   "s": 4.702,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_y74vsb": {
+   "s": 2.586,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_1chuuhr": {
+   "s": 2.377,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_s2n65b": {
+   "s": 3.239,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_lerr9w": {
+   "s": 2.273,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_r1yhd4": {
+   "s": 2.664,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_gcp1sr": {
+   "s": 1.62,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_ul3vjd": {
+   "s": 2.194,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_1r7088d": {
+   "s": 3.265,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_7xovd7": {
+   "s": 4.075,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_1v0v6rj": {
+   "s": 3.971,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_lp6rr5": {
+   "s": 2.038,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_kbypsh": {
+   "s": 2.273,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_1qd22x3": {
+   "s": 3.605,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_3dsf69": {
+   "s": 2.22,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_1lsm9kw": {
+   "s": 3.239,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_fgthla": {
+   "s": 4.127,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_18xhh1h": {
+   "s": 2.22,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_1a29wlc": {
+   "s": 2.482,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_zzd636": {
+   "s": 3.997,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_iog74o": {
+   "s": 1.593,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_1roubvd": {
+   "s": 4.258,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_1vuigni": {
+   "s": 1.75,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_1vubvxf": {
+   "s": 4.075,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_1vjawi8": {
+   "s": 1.097,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_1i8ouay": {
+   "s": 3.892,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_y3phf0": {
+   "s": 1.672,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_1cony2b": {
+   "s": 2.638,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_1xvtn2o": {
+   "s": 2.325,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "townsfolk_f_19l75vh": {
+   "s": 3.161,
+   "v": "705690224f264386b87fb598083ab022"
+  },
+  "narrator_15kzy4i": {
+   "s": 5.407,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_apqedv": {
+   "s": 8.229,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1k14ewe": {
+   "s": 9.718,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_cgd89e": {
+   "s": 7.131,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1t1fyx": {
+   "s": 11.05,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_511o9m": {
+   "s": 5.512,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1hmh2w5": {
+   "s": 11.442,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_9ufukz": {
+   "s": 8.647,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1noeoh2": {
+   "s": 6.269,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_wnsgjc": {
+   "s": 7.131,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_vnecvr": {
+   "s": 6.034,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_6rhibd": {
+   "s": 7.811,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_15qqoay": {
+   "s": 4.153,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1dj83rs": {
+   "s": 7.184,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1ck1u5n": {
+   "s": 6.949,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1p5u351": {
+   "s": 6.818,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "c02_revere_1h6a1v6": {
+   "s": 4.833,
+   "v": "d5519a629e3240f3aa3607e12d75b4f0"
+  },
+  "c02_revere_1q74utt": {
+   "s": 5.904,
+   "v": "d5519a629e3240f3aa3607e12d75b4f0"
+  },
+  "c02_revere_egqhmt": {
+   "s": 4.702,
+   "v": "d5519a629e3240f3aa3607e12d75b4f0"
+  },
+  "c02_revere_7qr09u": {
+   "s": 4.075,
+   "v": "d5519a629e3240f3aa3607e12d75b4f0"
+  },
+  "c02_revere_tlaovy": {
+   "s": 3.709,
+   "v": "d5519a629e3240f3aa3607e12d75b4f0"
+  },
+  "stroud2_1t8gsu3": {
+   "s": 6.583,
+   "v": "4290b0b2be9a49c2922bd7d363211e86"
+  },
+  "stroud2_2tw303": {
+   "s": 7.523,
+   "v": "4290b0b2be9a49c2922bd7d363211e86"
+  },
+  "stroud2_1u8n053": {
+   "s": 5.016,
+   "v": "4290b0b2be9a49c2922bd7d363211e86"
+  },
+  "stroud2_1wkden": {
+   "s": 0.758,
+   "v": "4290b0b2be9a49c2922bd7d363211e86"
+  },
+  "stroud2_p5z7lc": {
+   "s": 6.635,
+   "v": "4290b0b2be9a49c2922bd7d363211e86"
+  },
+  "stroud2_17ycgp6": {
+   "s": 4.833,
+   "v": "4290b0b2be9a49c2922bd7d363211e86"
+  },
+  "stroud2_237r3n": {
+   "s": 4.728,
+   "v": "4290b0b2be9a49c2922bd7d363211e86"
+  },
+  "stroud2_1xti7sw": {
+   "s": 1.959,
+   "v": "4290b0b2be9a49c2922bd7d363211e86"
+  },
+  "mose2_1ftj8fc": {
+   "s": 1.123,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_1udht8m": {
+   "s": 5.825,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_1h0goxw": {
+   "s": 1.071,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_vvrio9": {
+   "s": 4.911,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_l10t2y": {
+   "s": 3.109,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_1ca9oar": {
+   "s": 3.265,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_1sgkrdw": {
+   "s": 1.907,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_e92eyg": {
+   "s": 3.344,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_1axkeou": {
+   "s": 3.527,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_1uiy7bu": {
+   "s": 3.291,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_vzitoj": {
+   "s": 1.62,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_r5cfw9": {
+   "s": 6.478,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_94hg6r": {
+   "s": 3.553,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_19gas10": {
+   "s": 2.978,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_hedo76": {
+   "s": 5.46,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_ds3a08": {
+   "s": 4.441,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_85gi85": {
+   "s": 3.683,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_2altg0": {
+   "s": 6.504,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_18d428o": {
+   "s": 5.042,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_1a17p5b": {
+   "s": 6.635,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_1hkv9af": {
+   "s": 4.807,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_10y31xq": {
+   "s": 2.847,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_1u9esm": {
+   "s": 0.862,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_114myic": {
+   "s": 7.68,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_1i7phq": {
+   "s": 5.747,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "c02_washington_1uqydz7": {
+   "s": 2.116,
+   "v": "bf322df2096a46f18c579d0baa36f41d"
+  },
+  "c02_washington_e8uk4j": {
+   "s": 1.855,
+   "v": "bf322df2096a46f18c579d0baa36f41d"
+  },
+  "c02_washington_o3vbb5": {
+   "s": 4.258,
+   "v": "bf322df2096a46f18c579d0baa36f41d"
+  },
+  "c02_glover_1yop90l": {
+   "s": 5.277,
+   "v": "63b383d3325c41698f1531736664c569"
+  },
+  "c02_glover_1q819iu": {
+   "s": 1.019,
+   "v": "63b383d3325c41698f1531736664c569"
+  },
+  "c02_glover_k92pap": {
+   "s": 2.691,
+   "v": "63b383d3325c41698f1531736664c569"
+  },
+  "c02_glover_xcy11x": {
+   "s": 3.84,
+   "v": "63b383d3325c41698f1531736664c569"
+  },
+  "c02_glover_6ld4bo": {
+   "s": 2.847,
+   "v": "63b383d3325c41698f1531736664c569"
+  },
+  "c02_glover_858pc9": {
+   "s": 3.709,
+   "v": "63b383d3325c41698f1531736664c569"
+  },
+  "c02_glover_14wa243": {
+   "s": 3.161,
+   "v": "63b383d3325c41698f1531736664c569"
+  },
+  "c02_glover_9ccnv9": {
+   "s": 4.702,
+   "v": "63b383d3325c41698f1531736664c569"
+  },
+  "c02_titus_pk82bn": {
+   "s": 6.348,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_1qou5aa": {
+   "s": 1.62,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_1nme5gr": {
+   "s": 1.959,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_dewqnc": {
+   "s": 3.082,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_9kfte3": {
+   "s": 4.911,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_kok9w": {
+   "s": 4.885,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_u7tby9": {
+   "s": 1.28,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_pu8hha": {
+   "s": 4.023,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_1dy1fbn": {
+   "s": 5.042,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_pykk3j": {
+   "s": 4.937,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_hqc7qd": {
+   "s": 5.878,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_1aq3afm": {
+   "s": 6.034,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_i3mewu": {
+   "s": 7.079,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_34agbg": {
+   "s": 4.31,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_detua7": {
+   "s": 3.657,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_27e56m": {
+   "s": 4.258,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_r6xxhf": {
+   "s": 1.829,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_1twp8qt": {
+   "s": 2.56,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_1wvehx7": {
+   "s": 3.84,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_56p9m7": {
+   "s": 3.03,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_y9tfbo": {
+   "s": 3.788,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_1r80qji": {
+   "s": 4.023,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_i4tsqy": {
+   "s": 5.146,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_v99djv": {
+   "s": 4.624,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_wcqqvl": {
+   "s": 3.631,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_4khvzv": {
+   "s": 4.075,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_1dwoabd": {
+   "s": 1.176,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_1rft3y3": {
+   "s": 4.101,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_emhvhq": {
+   "s": 2.09,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_titus_kuvjlo": {
+   "s": 2.717,
+   "v": "0db6e93af420470b9d9b9a886dbaa954"
+  },
+  "c02_hale_r663ug": {
+   "s": 5.93,
+   "v": "e3cd384158934cc9a01029cd7d278634"
+  },
+  "c02_hale_roffsh": {
+   "s": 5.59,
+   "v": "e3cd384158934cc9a01029cd7d278634"
+  },
+  "c02_hale_1hftpp": {
+   "s": 4.31,
+   "v": "e3cd384158934cc9a01029cd7d278634"
+  },
+  "c02_hale_1926jvc": {
+   "s": 1.907,
+   "v": "e3cd384158934cc9a01029cd7d278634"
+  },
+  "c02_hale_1ngh2ci": {
+   "s": 3.683,
+   "v": "e3cd384158934cc9a01029cd7d278634"
+  },
+  "c02_hale_wsgqk7": {
+   "s": 5.904,
+   "v": "e3cd384158934cc9a01029cd7d278634"
+  },
+  "c02_hale_u3ro71": {
+   "s": 4.519,
+   "v": "e3cd384158934cc9a01029cd7d278634"
+  },
+  "c02_hale_m3wrpi": {
+   "s": 3.657,
+   "v": "e3cd384158934cc9a01029cd7d278634"
+  },
+  "c02_hale_1mps07v": {
+   "s": 3.004,
+   "v": "e3cd384158934cc9a01029cd7d278634"
+  },
+  "c02_hale_1k6g5ki": {
+   "s": 2.769,
+   "v": "e3cd384158934cc9a01029cd7d278634"
+  },
+  "c02_hale_wyi2jf": {
+   "s": 1.358,
+   "v": "e3cd384158934cc9a01029cd7d278634"
+  },
+  "mose2_1q4ajf4": {
+   "s": 7.758,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_17yjrza": {
+   "s": 3.762,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_1a67oyr": {
+   "s": 5.669,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_1tnt3jd": {
+   "s": 3.605,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_y3wasq": {
+   "s": 1.411,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_8si8t4": {
+   "s": 3.187,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_1a8j0gm": {
+   "s": 4.911,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_1rfcepf": {
+   "s": 4.989,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_tbcimx": {
+   "s": 4.859,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_geyf36": {
+   "s": 1.463,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_qwv9ex": {
+   "s": 2.664,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_l1ez8n": {
+   "s": 0.888,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_mvh31r": {
+   "s": 0.653,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_3k4tmx": {
+   "s": 3.605,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_5lbsbu": {
+   "s": 0.575,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_rjqxid": {
+   "s": 3.291,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_z1rv7": {
+   "s": 2.821,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_cbqwse": {
+   "s": 1.384,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_ah2sfm": {
+   "s": 3.971,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_pmvjrd": {
+   "s": 2.847,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_2aa78k": {
+   "s": 2.142,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_y71xj9": {
+   "s": 3.213,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "mose2_94tgas": {
+   "s": 3.84,
+   "v": "4af9620de1ee4195851925f89a75bb56"
+  },
+  "townsfolk_f_1qpo574": {
+   "s": 4.31,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_sq0ihr": {
+   "s": 1.228,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_1yo7v9x": {
+   "s": 4.049,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_1uybu1e": {
+   "s": 2.22,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_khzg3v": {
+   "s": 3.109,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_1p8ovoh": {
+   "s": 2.9,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_1ysresm": {
+   "s": 3.84,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_suxqge": {
+   "s": 3.84,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_1tesz68": {
+   "s": 2.978,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_vch1yk": {
+   "s": 3.657,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_zg32a8": {
+   "s": 2.638,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_1fs6thh": {
+   "s": 4.18,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_1b5rfbn": {
+   "s": 2.769,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_1yltf4g": {
+   "s": 2.168,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_152qjlg": {
+   "s": 2.403,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_1kohfgg": {
+   "s": 3.318,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_1geovxz": {
+   "s": 3.291,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_h8fcwl": {
+   "s": 3.082,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_pabhyo": {
+   "s": 3.291,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_4u0d6e": {
+   "s": 3.971,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_16csds0": {
+   "s": 0.967,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_1vkl7xu": {
+   "s": 3.762,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_14of4m4": {
+   "s": 1.097,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "c02_armistead_1fvwf5": {
+   "s": 5.721,
+   "v": "732ea755bd9e446eb31dc79966b50428"
+  },
+  "c02_armistead_yn0bot": {
+   "s": 6.531,
+   "v": "732ea755bd9e446eb31dc79966b50428"
+  },
+  "c02_armistead_pksthd": {
+   "s": 7.419,
+   "v": "732ea755bd9e446eb31dc79966b50428"
+  },
+  "c02_armistead_10quy0u": {
+   "s": 5.016,
+   "v": "732ea755bd9e446eb31dc79966b50428"
+  },
+  "c10_calvin_18ty2di": {
+   "s": 2.403,
+   "v": "732ea755bd9e446eb31dc79966b50428"
+  },
+  "c10_calvin_p58099": {
+   "s": 2.273,
+   "v": "732ea755bd9e446eb31dc79966b50428"
+  },
+  "c10_calvin_awqcvz": {
+   "s": 4.598,
+   "v": "732ea755bd9e446eb31dc79966b50428"
+  },
+  "c10_calvin_ay5owv": {
+   "s": 5.538,
+   "v": "732ea755bd9e446eb31dc79966b50428"
+  },
+  "c10_calvin_127ax4a": {
+   "s": 5.538,
+   "v": "732ea755bd9e446eb31dc79966b50428"
+  },
+  "c10_calvin_iyc35n": {
+   "s": 4.049,
+   "v": "732ea755bd9e446eb31dc79966b50428"
+  },
+  "c10_calvin_hr1jd8": {
+   "s": 4.807,
+   "v": "732ea755bd9e446eb31dc79966b50428"
+  },
+  "c10_calvin_1jmsemy": {
+   "s": 7.34,
+   "v": "732ea755bd9e446eb31dc79966b50428"
+  },
+  "c10_calvin_1ta8k54": {
+   "s": 5.59,
+   "v": "732ea755bd9e446eb31dc79966b50428"
+  },
+  "c10_calvin_14t6g8z": {
+   "s": 6.452,
+   "v": "732ea755bd9e446eb31dc79966b50428"
+  },
+  "c10_calvin_t2xyfl": {
+   "s": 3.109,
+   "v": "732ea755bd9e446eb31dc79966b50428"
+  },
+  "c10_calvin_1ervilm": {
+   "s": 6.792,
+   "v": "732ea755bd9e446eb31dc79966b50428"
+  },
+  "c10_calvin_pq1jyf": {
+   "s": 1.959,
+   "v": "732ea755bd9e446eb31dc79966b50428"
+  },
+  "c10_calvin_1vz1sko": {
+   "s": 3.631,
+   "v": "732ea755bd9e446eb31dc79966b50428"
+  },
+  "c10_calvin_bhmmq8": {
+   "s": 4.336,
+   "v": "732ea755bd9e446eb31dc79966b50428"
+  },
+  "c10_calvin_1jkz25d": {
+   "s": 2.769,
+   "v": "732ea755bd9e446eb31dc79966b50428"
+  },
+  "c10_calvin_1efdgis": {
+   "s": 2.691,
+   "v": "732ea755bd9e446eb31dc79966b50428"
+  },
+  "c10_calvin_145svqx": {
+   "s": 3.448,
+   "v": "732ea755bd9e446eb31dc79966b50428"
+  },
+  "c10_calvin_ijk8o7": {
+   "s": 3.997,
+   "v": "732ea755bd9e446eb31dc79966b50428"
+  },
+  "townsfolk_f_v9c2pm": {
+   "s": 3.344,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_1yrsi7m": {
+   "s": 2.116,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_moqos7": {
+   "s": 3.318,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_dn7wgr": {
+   "s": 3.239,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_xi0njj": {
+   "s": 2.638,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_oso1xy": {
+   "s": 2.273,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_say4fz": {
+   "s": 2.717,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_1e12czc": {
+   "s": 2.168,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_1w1ajf4": {
+   "s": 2.429,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_1xuf9eu": {
+   "s": 2.612,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_1yj0u46": {
+   "s": 3.265,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_ig7pbt": {
+   "s": 2.769,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_12ay5dx": {
+   "s": 2.952,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_1r950a1": {
+   "s": 2.194,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_wedumi": {
+   "s": 1.776,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_1d7dnhx": {
+   "s": 2.638,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_1vgxgoo": {
+   "s": 2.821,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_1f9jf6d": {
+   "s": 2.273,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_1kq3qsn": {
+   "s": 2.717,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_1cywznf": {
+   "s": 3.422,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_1pwl2p": {
+   "s": 1.959,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_s53oyj": {
+   "s": 2.743,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_2r13vr": {
+   "s": 2.847,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_1het2ur": {
+   "s": 3.213,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_1quromy": {
+   "s": 3.709,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_1pd7o97": {
+   "s": 1.75,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_1va3lp6": {
+   "s": 2.691,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_1viwmjh": {
+   "s": 2.952,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_fzls39": {
+   "s": 2.116,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_nvxul0": {
+   "s": 2.769,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_u9f3sy": {
+   "s": 1.933,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_r9da2g": {
+   "s": 3.709,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_5ubdu1": {
+   "s": 1.776,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_9zxt7x": {
+   "s": 2.377,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_f_54564q": {
+   "s": 3.709,
+   "v": "0984f8581bbb4e5e980a990abb865874"
+  },
+  "townsfolk_17fh9if": {
+   "s": 3.422,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_1c7i31h": {
+   "s": 2.22,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_ow042g": {
+   "s": 3.448,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_s2rbcs": {
+   "s": 3.396,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_1tpeydo": {
+   "s": 2.795,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_adhn4r": {
+   "s": 2.429,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_6cuzg2": {
+   "s": 2.873,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_1ke1hef": {
+   "s": 2.325,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_1fv4jsr": {
+   "s": 2.691,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_1gkp3p": {
+   "s": 2.873,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_1thejxr": {
+   "s": 3.527,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_744r50": {
+   "s": 3.187,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_8iqk2u": {
+   "s": 3.396,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_wq3cbw": {
+   "s": 2.456,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_udzsmz": {
+   "s": 1.855,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_pfixdc": {
+   "s": 2.821,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_q98dwp": {
+   "s": 3.161,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_6qhtoi": {
+   "s": 2.638,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_n7g432": {
+   "s": 3.213,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_8ueaps": {
+   "s": 3.997,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_38402w": {
+   "s": 2.351,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_1ju40d0": {
+   "s": 3.004,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_i22bzs": {
+   "s": 3.187,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_10l63m6": {
+   "s": 3.527,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_12wbpnv": {
+   "s": 4.127,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_18ufy1j": {
+   "s": 3.161,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_18l2mz9": {
+   "s": 2.325,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_wgnmdw": {
+   "s": 3.997,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_1s1qupa": {
+   "s": 1.62,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_fk81sg": {
+   "s": 3.213,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_y1bi6z": {
+   "s": 3.422,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_h12oqt": {
+   "s": 4.493,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_xrbr96": {
+   "s": 4.127,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "townsfolk_gcronb": {
+   "s": 3.944,
+   "v": "1f97ab64476c4e468a0888ae22954dab"
+  },
+  "c03_clark_hzpcqq": {
+   "s": 3.683,
+   "v": "5e0c5ae003b54858a8be12ad0251b5f7"
+  },
+  "c03_clark_7csdgm": {
+   "s": 3.109,
+   "v": "5e0c5ae003b54858a8be12ad0251b5f7"
+  },
+  "c03_clark_157o14c": {
+   "s": 3.892,
+   "v": "5e0c5ae003b54858a8be12ad0251b5f7"
+  },
+  "c03_clark_1co28xn": {
+   "s": 5.564,
+   "v": "5e0c5ae003b54858a8be12ad0251b5f7"
+  },
+  "c03_clark_ubmjjb": {
+   "s": 4.467,
+   "v": "5e0c5ae003b54858a8be12ad0251b5f7"
+  },
+  "narrator_u3eqdn": {
+   "s": 10.475,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1ammrgn": {
+   "s": 6.374,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_16xjbb2": {
+   "s": 10.423,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1gtq1w4": {
+   "s": 7.001,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_ylkdm": {
+   "s": 5.59,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_8w8bqi": {
+   "s": 6.949,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1ygpdro": {
+   "s": 10.919,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_rg6sgy": {
+   "s": 5.59,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_12jkn0r": {
+   "s": 7.34,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_76cu5n": {
+   "s": 11.624,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_cjx4zx": {
+   "s": 8.333,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1e9g3sh": {
+   "s": 7.68,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_qkx1qr": {
+   "s": 5.721,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1c3ujde": {
+   "s": 8.49,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1rbbpo1": {
+   "s": 4.807,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "elder3_byq7yi": {
+   "s": 7.758,
+   "v": "22220edad3e748d386b68377ae0fe0f2"
+  },
+  "elder3_wgrzo8": {
+   "s": 4.023,
+   "v": "22220edad3e748d386b68377ae0fe0f2"
+  },
+  "elder3_wqc2sh": {
+   "s": 5.799,
+   "v": "22220edad3e748d386b68377ae0fe0f2"
+  },
+  "elder3_1tzqc8k": {
+   "s": 5.956,
+   "v": "22220edad3e748d386b68377ae0fe0f2"
+  },
+  "elder3_1x61thu": {
+   "s": 8.072,
+   "v": "22220edad3e748d386b68377ae0fe0f2"
+  },
+  "elder3_1pkv8xg": {
+   "s": 4.989,
+   "v": "22220edad3e748d386b68377ae0fe0f2"
+  },
+  "elder3_1f0x25e": {
+   "s": 6.844,
+   "v": "22220edad3e748d386b68377ae0fe0f2"
+  },
+  "elder3_11poi3n": {
+   "s": 3.918,
+   "v": "22220edad3e748d386b68377ae0fe0f2"
+  },
+  "elder3_1gpemqt": {
+   "s": 9.587,
+   "v": "22220edad3e748d386b68377ae0fe0f2"
+  },
+  "elder3_1f3kjdv": {
+   "s": 1.332,
+   "v": "22220edad3e748d386b68377ae0fe0f2"
+  },
+  "elder3_1pbvne": {
+   "s": 3.5,
+   "v": "22220edad3e748d386b68377ae0fe0f2"
+  },
+  "elder3_1itmkxj": {
+   "s": 6.896,
+   "v": "22220edad3e748d386b68377ae0fe0f2"
+  },
+  "elder3_tel1bl": {
+   "s": 3.37,
+   "v": "22220edad3e748d386b68377ae0fe0f2"
+  },
+  "elder3_13zb19z": {
+   "s": 7.445,
+   "v": "22220edad3e748d386b68377ae0fe0f2"
+  },
+  "elder3_2qxxki": {
+   "s": 4.31,
+   "v": "22220edad3e748d386b68377ae0fe0f2"
+  },
+  "elder3_98kc84": {
+   "s": 3.135,
+   "v": "22220edad3e748d386b68377ae0fe0f2"
+  },
+  "elder3_3zatx7": {
+   "s": 4.598,
+   "v": "22220edad3e748d386b68377ae0fe0f2"
+  },
+  "elder3_u0zu2d": {
+   "s": 3.37,
+   "v": "22220edad3e748d386b68377ae0fe0f2"
+  },
+  "elder3_fo6wua": {
+   "s": 5.904,
+   "v": "22220edad3e748d386b68377ae0fe0f2"
+  },
+  "elder3_1szqjga": {
+   "s": 6.139,
+   "v": "22220edad3e748d386b68377ae0fe0f2"
+  },
+  "c03_york_cl3fqr": {
+   "s": 3.5,
+   "v": "054d313a29aa48bca65275f73647e7c9"
+  },
+  "c03_york_1t6mxs0": {
+   "s": 5.512,
+   "v": "054d313a29aa48bca65275f73647e7c9"
+  },
+  "c03_york_6kp2fy": {
+   "s": 4.885,
+   "v": "054d313a29aa48bca65275f73647e7c9"
+  },
+  "c03_york_1pjcvlu": {
+   "s": 4.153,
+   "v": "054d313a29aa48bca65275f73647e7c9"
+  },
+  "c03_york_iwy15u": {
+   "s": 4.362,
+   "v": "054d313a29aa48bca65275f73647e7c9"
+  },
+  "c03_york_jvjej6": {
+   "s": 4.859,
+   "v": "054d313a29aa48bca65275f73647e7c9"
+  },
+  "c03_york_14ne0bt": {
+   "s": 2.038,
+   "v": "054d313a29aa48bca65275f73647e7c9"
+  },
+  "c03_york_q7yker": {
+   "s": 6.4,
+   "v": "054d313a29aa48bca65275f73647e7c9"
+  },
+  "c03_york_otu9bx": {
+   "s": 5.747,
+   "v": "054d313a29aa48bca65275f73647e7c9"
+  },
+  "c03_york_1h91xch": {
+   "s": 4.911,
+   "v": "054d313a29aa48bca65275f73647e7c9"
+  },
+  "c03_york_12d4pe1": {
+   "s": 5.904,
+   "v": "054d313a29aa48bca65275f73647e7c9"
+  },
+  "mose3_1tyna3w": {
+   "s": 6.922,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_gzknc9": {
+   "s": 6.087,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_26wfw9": {
+   "s": 5.486,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_ych5yx": {
+   "s": 3.291,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_izekfk": {
+   "s": 2.351,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_1raq90h": {
+   "s": 6.426,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_19csyjn": {
+   "s": 2.403,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_1tc4btv": {
+   "s": 1.985,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_164zopy": {
+   "s": 3.971,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_omylv6": {
+   "s": 3.709,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_1o4utu5": {
+   "s": 2.56,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_15yh78a": {
+   "s": 2.691,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_1aob34u": {
+   "s": 4.18,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_1yyddn7": {
+   "s": 4.284,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_vg8toj": {
+   "s": 6.191,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_163opiu": {
+   "s": 4.598,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_n84h9": {
+   "s": 4.963,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_xfuncx": {
+   "s": 2.664,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_1an17o6": {
+   "s": 1.489,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_1mvqslc": {
+   "s": 1.202,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_dlhwdj": {
+   "s": 2.978,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_2hcnrb": {
+   "s": 1.149,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_1f3vnty": {
+   "s": 1.202,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_18tsfch": {
+   "s": 2.299,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_1ts8s18": {
+   "s": 1.672,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_x9brd3": {
+   "s": 1.306,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_rnpzn0": {
+   "s": 0.914,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_5fctw9": {
+   "s": 3.422,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_17d8mdm": {
+   "s": 3.291,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_1z05gc3": {
+   "s": 1.149,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "c03_sacagawea_l6p3hh": {
+   "s": 6.06,
+   "v": "cbc3add1f54546e6a4a1964bacb8b122"
+  },
+  "c03_sacagawea_18q1w2k": {
+   "s": 4.493,
+   "v": "cbc3add1f54546e6a4a1964bacb8b122"
+  },
+  "c03_sacagawea_1ryxxml": {
+   "s": 3.082,
+   "v": "cbc3add1f54546e6a4a1964bacb8b122"
+  },
+  "c03_sacagawea_x7u7vs": {
+   "s": 4.571,
+   "v": "cbc3add1f54546e6a4a1964bacb8b122"
+  },
+  "c03_sacagawea_1sck0xt": {
+   "s": 4.754,
+   "v": "cbc3add1f54546e6a4a1964bacb8b122"
+  },
+  "c03_sacagawea_zqupgs": {
+   "s": 1.358,
+   "v": "cbc3add1f54546e6a4a1964bacb8b122"
+  },
+  "c03_sacagawea_1b0744o": {
+   "s": 1.881,
+   "v": "cbc3add1f54546e6a4a1964bacb8b122"
+  },
+  "stroud3_1tmb0vt": {
+   "s": 3.997,
+   "v": "e041d483a7b54d96a6b91676468b304b"
+  },
+  "stroud3_1qwgp8o": {
+   "s": 6.296,
+   "v": "e041d483a7b54d96a6b91676468b304b"
+  },
+  "stroud3_1cq3rr5": {
+   "s": 5.616,
+   "v": "e041d483a7b54d96a6b91676468b304b"
+  },
+  "stroud3_djthxb": {
+   "s": 4.101,
+   "v": "e041d483a7b54d96a6b91676468b304b"
+  },
+  "stroud3_16ixvcc": {
+   "s": 0.862,
+   "v": "e041d483a7b54d96a6b91676468b304b"
+  },
+  "stroud3_14m9naz": {
+   "s": 2.403,
+   "v": "e041d483a7b54d96a6b91676468b304b"
+  },
+  "c07_wilbur_zafjnm": {
+   "s": 4.31,
+   "v": "e041d483a7b54d96a6b91676468b304b"
+  },
+  "c03_dolley_1oollht": {
+   "s": 5.695,
+   "v": "16cabdb7f8d240569aff36c9e480d783"
+  },
+  "c03_dolley_tm95of": {
+   "s": 4.728,
+   "v": "16cabdb7f8d240569aff36c9e480d783"
+  },
+  "c03_dolley_ub64vy": {
+   "s": 6.478,
+   "v": "16cabdb7f8d240569aff36c9e480d783"
+  },
+  "c03_dolley_n6pq6n": {
+   "s": 3.37,
+   "v": "16cabdb7f8d240569aff36c9e480d783"
+  },
+  "c03_pryce_1m3f3qf": {
+   "s": 4.441,
+   "v": "f83f2e43d24b4bccb3bd3a63a950aa93"
+  },
+  "c03_pryce_py03t2": {
+   "s": 4.389,
+   "v": "f83f2e43d24b4bccb3bd3a63a950aa93"
+  },
+  "c03_pryce_rg1wp7": {
+   "s": 2.56,
+   "v": "f83f2e43d24b4bccb3bd3a63a950aa93"
+  },
+  "c03_pryce_1k8ciiw": {
+   "s": 3.657,
+   "v": "f83f2e43d24b4bccb3bd3a63a950aa93"
+  },
+  "c03_pryce_ofyyzj": {
+   "s": 5.747,
+   "v": "f83f2e43d24b4bccb3bd3a63a950aa93"
+  },
+  "c03_pryce_1jic3l4": {
+   "s": 3.265,
+   "v": "f83f2e43d24b4bccb3bd3a63a950aa93"
+  },
+  "c03_pryce_1r7xfge": {
+   "s": 4.101,
+   "v": "f83f2e43d24b4bccb3bd3a63a950aa93"
+  },
+  "c03_pryce_6tjni1": {
+   "s": 1.541,
+   "v": "f83f2e43d24b4bccb3bd3a63a950aa93"
+  },
+  "c03_jennings_3kzlwd": {
+   "s": 3.631,
+   "v": "46e0918a02394873b5ca889b27b3fa66"
+  },
+  "c03_jennings_iv9nnw": {
+   "s": 6.191,
+   "v": "46e0918a02394873b5ca889b27b3fa66"
+  },
+  "c03_jennings_xoabk4": {
+   "s": 4.206,
+   "v": "46e0918a02394873b5ca889b27b3fa66"
+  },
+  "c03_jennings_id4nfb": {
+   "s": 3.004,
+   "v": "46e0918a02394873b5ca889b27b3fa66"
+  },
+  "c03_jennings_o0qap8": {
+   "s": 5.93,
+   "v": "46e0918a02394873b5ca889b27b3fa66"
+  },
+  "c03_jennings_h25nr3": {
+   "s": 2.351,
+   "v": "46e0918a02394873b5ca889b27b3fa66"
+  },
+  "c03_jackson_i9u74l": {
+   "s": 5.59,
+   "v": "79d0bd3e4e5444b18f7b6d89b5927bf1"
+  },
+  "c03_jackson_3doen3": {
+   "s": 7.21,
+   "v": "79d0bd3e4e5444b18f7b6d89b5927bf1"
+  },
+  "c03_jackson_bpu1q3": {
+   "s": 1.358,
+   "v": "79d0bd3e4e5444b18f7b6d89b5927bf1"
+  },
+  "c03_jackson_1vbye1v": {
+   "s": 3.474,
+   "v": "79d0bd3e4e5444b18f7b6d89b5927bf1"
+  },
+  "c03_jackson_16uq21s": {
+   "s": 5.355,
+   "v": "79d0bd3e4e5444b18f7b6d89b5927bf1"
+  },
+  "c03_lafitte_vctlic": {
+   "s": 7.576,
+   "v": "6546f1a290d64c22b42160976669f844"
+  },
+  "c03_lafitte_1iu4ver": {
+   "s": 6.4,
+   "v": "6546f1a290d64c22b42160976669f844"
+  },
+  "c03_lafitte_1g2052j": {
+   "s": 2.926,
+   "v": "6546f1a290d64c22b42160976669f844"
+  },
+  "c03_lafitte_1lr24ic": {
+   "s": 2.168,
+   "v": "6546f1a290d64c22b42160976669f844"
+  },
+  "c03_savary_14vce2f": {
+   "s": 2.299,
+   "v": "525318fedcca4948acb906f2f3a9af0d"
+  },
+  "c03_savary_f1zj6l": {
+   "s": 7.288,
+   "v": "525318fedcca4948acb906f2f3a9af0d"
+  },
+  "c03_savary_1hxt33o": {
+   "s": 4.545,
+   "v": "525318fedcca4948acb906f2f3a9af0d"
+  },
+  "c03_savary_1r30v2o": {
+   "s": 3.448,
+   "v": "525318fedcca4948acb906f2f3a9af0d"
+  },
+  "c03_savary_q33nre": {
+   "s": 5.12,
+   "v": "525318fedcca4948acb906f2f3a9af0d"
+  },
+  "c03_savary_1s0ms1c": {
+   "s": 2.299,
+   "v": "525318fedcca4948acb906f2f3a9af0d"
+  },
+  "c03_savary_13e4ek0": {
+   "s": 4.284,
+   "v": "525318fedcca4948acb906f2f3a9af0d"
+  },
+  "c03_baptiste_bieioi": {
+   "s": 4.18,
+   "v": "cf8bf47affff47cbb7cae433b5861cac"
+  },
+  "c03_baptiste_1swsehr": {
+   "s": 1.149,
+   "v": "cf8bf47affff47cbb7cae433b5861cac"
+  },
+  "hero_boy_18m0llm": {
+   "s": 1.019,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1t19nu2": {
+   "s": 1.332,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_wifsbq": {
+   "s": 1.176,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_o2smwk": {
+   "s": 0.81,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_51eull": {
+   "s": 1.254,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_apbbs3": {
+   "s": 1.541,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1rl1ti6": {
+   "s": 1.28,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1lwfvbh": {
+   "s": 1.123,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_dz2bl2": {
+   "s": 0.731,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_612kzg": {
+   "s": 0.81,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1ez0fun": {
+   "s": 1.489,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1gntnb3": {
+   "s": 1.62,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_sicivl": {
+   "s": 1.358,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_ooen0t": {
+   "s": 1.907,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_mvnfpd": {
+   "s": 1.149,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_gtjly6": {
+   "s": 0.914,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_a4g7f": {
+   "s": 0.967,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_ae1w5u": {
+   "s": 2.377,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1t8ym2n": {
+   "s": 0.679,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1b760mo": {
+   "s": 3.553,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_11fm6ov": {
+   "s": 1.698,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1nlpfo2": {
+   "s": 1.202,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_119sm7": {
+   "s": 1.776,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_joxbdq": {
+   "s": 0.784,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_132o6lj": {
+   "s": 0.862,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_8vkljg": {
+   "s": 0.888,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_14e9w92": {
+   "s": 1.202,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_u7upta": {
+   "s": 2.325,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_7m5jsu": {
+   "s": 1.776,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1ikj3mn": {
+   "s": 1.855,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_9zxwhp": {
+   "s": 2.011,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_h5abv4": {
+   "s": 0.94,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_2zdiiu": {
+   "s": 1.019,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_11872gz": {
+   "s": 1.254,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_15u13mi": {
+   "s": 1.019,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_11qneo2": {
+   "s": 1.332,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1skt9eu": {
+   "s": 1.463,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1u0fveb": {
+   "s": 1.045,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_8gtbn": {
+   "s": 0.653,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1jdckqe": {
+   "s": 0.758,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_39d1b6": {
+   "s": 0.862,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1q9ogcr": {
+   "s": 3.004,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1pnlwdd": {
+   "s": 1.907,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1m0yk6z": {
+   "s": 3.135,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_nl8wx5": {
+   "s": 1.306,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_16myz60": {
+   "s": 1.045,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_pit58i": {
+   "s": 0.731,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_12e0a9z": {
+   "s": 1.358,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_mhgwz": {
+   "s": 1.384,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_opgay8": {
+   "s": 2.011,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1w1kw1x": {
+   "s": 1.149,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_pjert7": {
+   "s": 2.429,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_13g7gal": {
+   "s": 0.993,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1l8ops8": {
+   "s": 0.784,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1hyiunx": {
+   "s": 3.03,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1g3ucmc": {
+   "s": 1.907,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_dq8fgw": {
+   "s": 1.489,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_jptg6p": {
+   "s": 0.679,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_d5jchm": {
+   "s": 0.967,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_11e5eeu": {
+   "s": 0.993,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_znma9g": {
+   "s": 1.019,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1891c51": {
+   "s": 1.776,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1y7jxum": {
+   "s": 1.802,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1ch9w81": {
+   "s": 1.411,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_girl_jxpbdu": {
+   "s": 1.228,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1ew1h0i": {
+   "s": 1.567,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1x7l18e": {
+   "s": 1.384,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_12of70": {
+   "s": 1.071,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_nx51sx": {
+   "s": 1.463,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1b9auhn": {
+   "s": 1.698,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_j7coly": {
+   "s": 1.437,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_38gbk5": {
+   "s": 1.463,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_b1p7ym": {
+   "s": 0.81,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1g5c7fo": {
+   "s": 0.914,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1apvxqv": {
+   "s": 1.802,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_9b2d6f": {
+   "s": 1.959,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_f4lcdl": {
+   "s": 1.776,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_qadl1": {
+   "s": 2.273,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_16c8acp": {
+   "s": 1.384,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1f4u7cm": {
+   "s": 1.202,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1qreig3": {
+   "s": 1.228,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_16izoa": {
+   "s": 2.873,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1a4bm3r": {
+   "s": 0.81,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1m87hag": {
+   "s": 4.18,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1xliyon": {
+   "s": 1.959,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_bq1owq": {
+   "s": 1.541,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_19c9uf": {
+   "s": 2.09,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_on7wl2": {
+   "s": 0.862,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_14olpfj": {
+   "s": 0.993,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1ihuaxg": {
+   "s": 0.993,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_h1s00e": {
+   "s": 1.358,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_17s8r7a": {
+   "s": 2.586,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1kgw0xy": {
+   "s": 2.142,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_oixig7": {
+   "s": 2.299,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1qu1us5": {
+   "s": 2.508,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1de0gk8": {
+   "s": 1.071,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1lwzgdq": {
+   "s": 1.176,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1ugcsd7": {
+   "s": 1.384,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1jxiyzm": {
+   "s": 1.228,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_4s8ane": {
+   "s": 1.541,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1iizezi": {
+   "s": 2.09,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_ctkjcb": {
+   "s": 1.228,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1bhgnob": {
+   "s": 0.784,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1h50swu": {
+   "s": 0.758,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1gb0loq": {
+   "s": 0.993,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_zr0543": {
+   "s": 3.37,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_4k99u1": {
+   "s": 2.247,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_dasdxf": {
+   "s": 3.474,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_os7pgh": {
+   "s": 1.541,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_17q2s8g": {
+   "s": 1.254,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_ugvx6": {
+   "s": 0.836,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1etp84v": {
+   "s": 1.62,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1u68iyj": {
+   "s": 1.62,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_yzkzns": {
+   "s": 2.351,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1b4w8ql": {
+   "s": 1.384,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1laur": {
+   "s": 2.691,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_18q3yqd": {
+   "s": 1.228,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1t5van4": {
+   "s": 0.914,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1qf6eqd": {
+   "s": 3.553,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_2jvhx8": {
+   "s": 2.09,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_13fha94": {
+   "s": 1.698,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_4gi1rt": {
+   "s": 0.81,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1mxy5gi": {
+   "s": 1.228,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_u565n2": {
+   "s": 1.228,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_158dyws": {
+   "s": 1.202,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1lcz9rx": {
+   "s": 2.142,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_m8jkgm": {
+   "s": 1.959,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_op1pvt": {
+   "s": 1.567,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "elder3_1u130p1": {
+   "s": 4.624,
+   "v": "22220edad3e748d386b68377ae0fe0f2"
+  },
+  "mose3_92nu1p": {
+   "s": 2.534,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_s5dhjo": {
+   "s": 3.187,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_dgpof7": {
+   "s": 1.228,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_13vn74z": {
+   "s": 1.593,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_1mauzvs": {
+   "s": 4.232,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_1m9d3dp": {
+   "s": 5.851,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_1wrny4n": {
+   "s": 7.68,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_obyu3t": {
+   "s": 1.071,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "mose3_sh29ad": {
+   "s": 1.097,
+   "v": "f75417620375404791a0777fcd6f4fe5"
+  },
+  "townsfolk_f_8ncfxs": {
+   "s": 1.907,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_1yww8jv": {
+   "s": 3.213,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_1e0ys5q": {
+   "s": 4.859,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_7v4sdv": {
+   "s": 2.586,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_gnhvtv": {
+   "s": 4.284,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_5d4502": {
+   "s": 2.064,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_nvi9nx": {
+   "s": 0.888,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_1g9b5ni": {
+   "s": 1.776,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_1hazpmh": {
+   "s": 1.123,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_olw9th": {
+   "s": 4.467,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_xmzw3c": {
+   "s": 1.254,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_vbs9ds": {
+   "s": 2.456,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_1mqfcpb": {
+   "s": 3.814,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_1unhbx1": {
+   "s": 1.097,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_10yf1nk": {
+   "s": 4.31,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_1idb4x6": {
+   "s": 3.5,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_723ffz": {
+   "s": 3.736,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_1473rq8": {
+   "s": 3.814,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_2fw9vm": {
+   "s": 4.127,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_1hqdixx": {
+   "s": 2.038,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_16c2rn9": {
+   "s": 4.467,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_1d5rfla": {
+   "s": 0.758,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_1g25k0l": {
+   "s": 2.743,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "narrator_44m4o6": {
+   "s": 4.754,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_ykv3rp": {
+   "s": 7.419,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1rp32h2": {
+   "s": 9.378,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_114lilz": {
+   "s": 6.008,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1px0zff": {
+   "s": 11.729,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_16onkuy": {
+   "s": 5.799,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1yq5pvz": {
+   "s": 6.896,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_11ajttw": {
+   "s": 5.538,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_x4tq0l": {
+   "s": 10.789,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1rkrpdv": {
+   "s": 6.113,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_shn044": {
+   "s": 5.904,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_jfpw6x": {
+   "s": 4.598,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1g4274p": {
+   "s": 10.945,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_oogy03": {
+   "s": 10.266,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_18b55kx": {
+   "s": 6.087,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1ayycmk": {
+   "s": 8.255,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "townsfolk_9ualp3": {
+   "s": 3.004,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_s1bvdn": {
+   "s": 2.847,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_wcbooy": {
+   "s": 3.265,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_1def2u0": {
+   "s": 3.109,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_3k8a7p": {
+   "s": 4.101,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_v47wbq": {
+   "s": 3.918,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_16r0kps": {
+   "s": 4.624,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_13nnz2j": {
+   "s": 2.586,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_1q6z4sl": {
+   "s": 3.291,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_1avh65r": {
+   "s": 2.978,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_17i5y1r": {
+   "s": 3.161,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_kqxq81": {
+   "s": 3.736,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_qjcbbl": {
+   "s": 1.593,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_zfznmt": {
+   "s": 4.023,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_1rcjqtb": {
+   "s": 3.605,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_105t8ft": {
+   "s": 3.553,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_19t3ezs": {
+   "s": 3.161,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_1g7jltl": {
+   "s": 3.527,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_tdpef": {
+   "s": 3.291,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_f15gas": {
+   "s": 1.541,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_1xvc98a": {
+   "s": 3.814,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_1xradwi": {
+   "s": 3.5,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_1g9eiuo": {
+   "s": 3.631,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_2x13s4": {
+   "s": 3.788,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_1diutga": {
+   "s": 2.09,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_zzd34a": {
+   "s": 2.926,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_y2tu17": {
+   "s": 3.605,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_2vzaev": {
+   "s": 2.717,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_1gg9pv0": {
+   "s": 2.9,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_p0ru7x": {
+   "s": 3.892,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_sgsr0g": {
+   "s": 3.527,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_kqzouf": {
+   "s": 2.534,
+   "v": "db6abd0e4d5544e4ac75d777d90b9a35"
+  },
+  "townsfolk_f_qclwvy": {
+   "s": 3.318,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_1cjrzw": {
+   "s": 3.03,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_7wmrpn": {
+   "s": 3.37,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_e33sdj": {
+   "s": 3.056,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_1cygcqs": {
+   "s": 3.709,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_1lqav1t": {
+   "s": 3.84,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_owmla7": {
+   "s": 4.31,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_1azkl1c": {
+   "s": 2.351,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_193scz2": {
+   "s": 3.161,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_11e8m32": {
+   "s": 2.691,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_n5z97m": {
+   "s": 2.9,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_ntrzb8": {
+   "s": 3.474,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_qi49u4": {
+   "s": 1.62,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_2bybxq": {
+   "s": 3.944,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_4i3yw4": {
+   "s": 3.422,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_1p7x5wu": {
+   "s": 3.291,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_1eqiaiz": {
+   "s": 3.344,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_1bhzoa4": {
+   "s": 3.422,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_zksmk4": {
+   "s": 3.187,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_1l2pv8z": {
+   "s": 1.463,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_1um5nez": {
+   "s": 3.683,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_x03ba9": {
+   "s": 3.448,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_i4ewvz": {
+   "s": 3.37,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_h7te3v": {
+   "s": 3.474,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_1o9djol": {
+   "s": 2.247,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_1cjl65e": {
+   "s": 1.881,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_4a6cib": {
+   "s": 2.508,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_1spu5vm": {
+   "s": 4.049,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_un8loz": {
+   "s": 3.082,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_o4lljr": {
+   "s": 3.971,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_1f30zvy": {
+   "s": 4.153,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "townsfolk_f_1mkadfo": {
+   "s": 1.62,
+   "v": "84a54330a178478a88e8c9589de585a0"
+  },
+  "elder4_xles4a": {
+   "s": 6.818,
+   "v": "9f5aabf3ac92443e821e2dc9c7914684"
+  },
+  "elder4_1p3o97s": {
+   "s": 6.348,
+   "v": "9f5aabf3ac92443e821e2dc9c7914684"
+  },
+  "elder4_c445c5": {
+   "s": 9.091,
+   "v": "9f5aabf3ac92443e821e2dc9c7914684"
+  },
+  "elder4_15sp1ux": {
+   "s": 4.232,
+   "v": "9f5aabf3ac92443e821e2dc9c7914684"
+  },
+  "elder4_xxzd2f": {
+   "s": 3.997,
+   "v": "9f5aabf3ac92443e821e2dc9c7914684"
+  },
+  "elder4_15lx8yd": {
+   "s": 5.277,
+   "v": "9f5aabf3ac92443e821e2dc9c7914684"
+  },
+  "elder4_1hg7bz0": {
+   "s": 7.079,
+   "v": "9f5aabf3ac92443e821e2dc9c7914684"
+  },
+  "elder4_1g0bprh": {
+   "s": 2.351,
+   "v": "9f5aabf3ac92443e821e2dc9c7914684"
+  },
+  "elder4_1eud1xm": {
+   "s": 7.236,
+   "v": "9f5aabf3ac92443e821e2dc9c7914684"
+  },
+  "elder4_1m42530": {
+   "s": 3.683,
+   "v": "9f5aabf3ac92443e821e2dc9c7914684"
+  },
+  "elder4_131c5ez": {
+   "s": 3.03,
+   "v": "9f5aabf3ac92443e821e2dc9c7914684"
+  },
+  "elder4_1g0ryda": {
+   "s": 6.531,
+   "v": "9f5aabf3ac92443e821e2dc9c7914684"
+  },
+  "elder4_1we6exo": {
+   "s": 6.087,
+   "v": "9f5aabf3ac92443e821e2dc9c7914684"
+  },
+  "elder4_1p416am": {
+   "s": 3.788,
+   "v": "9f5aabf3ac92443e821e2dc9c7914684"
+  },
+  "elder4_ohry5x": {
+   "s": 2.691,
+   "v": "9f5aabf3ac92443e821e2dc9c7914684"
+  },
+  "elder4_1fpirlm": {
+   "s": 3.109,
+   "v": "9f5aabf3ac92443e821e2dc9c7914684"
+  },
+  "elder4_1krge4i": {
+   "s": 4.127,
+   "v": "9f5aabf3ac92443e821e2dc9c7914684"
+  },
+  "stroud4_w6l2au": {
+   "s": 7.158,
+   "v": "e5f9e6c65fde44b489d0dca84f801316"
+  },
+  "stroud4_1q2kqdv": {
+   "s": 5.695,
+   "v": "e5f9e6c65fde44b489d0dca84f801316"
+  },
+  "stroud4_e14knx": {
+   "s": 8.202,
+   "v": "e5f9e6c65fde44b489d0dca84f801316"
+  },
+  "stroud4_1ee3o3x": {
+   "s": 6.426,
+   "v": "e5f9e6c65fde44b489d0dca84f801316"
+  },
+  "stroud4_1ywnj5j": {
+   "s": 7.602,
+   "v": "e5f9e6c65fde44b489d0dca84f801316"
+  },
+  "stroud4_1da7xxd": {
+   "s": 9.064,
+   "v": "e5f9e6c65fde44b489d0dca84f801316"
+  },
+  "stroud4_18qckl7": {
+   "s": 4.989,
+   "v": "e5f9e6c65fde44b489d0dca84f801316"
+  },
+  "stroud4_1qalioe": {
+   "s": 2.586,
+   "v": "e5f9e6c65fde44b489d0dca84f801316"
+  },
+  "c04_catcher_1y59ycp": {
+   "s": 6.008,
+   "v": "6edd59e428b845f390cb57349530f81f"
+  },
+  "c04_catcher_2otkd5": {
+   "s": 0.836,
+   "v": "6edd59e428b845f390cb57349530f81f"
+  },
+  "c04_catcher_1a0trrj": {
+   "s": 4.65,
+   "v": "6edd59e428b845f390cb57349530f81f"
+  },
+  "c04_catcher_xs9ghb": {
+   "s": 5.721,
+   "v": "6edd59e428b845f390cb57349530f81f"
+  },
+  "c04_catcher_yzqqor": {
+   "s": 3.762,
+   "v": "6edd59e428b845f390cb57349530f81f"
+  },
+  "c04_catcher_a3l6vu": {
+   "s": 3.448,
+   "v": "6edd59e428b845f390cb57349530f81f"
+  },
+  "c04_catcher_1h2ug3n": {
+   "s": 5.669,
+   "v": "6edd59e428b845f390cb57349530f81f"
+  },
+  "c04_catcher_fjdwde": {
+   "s": 8.098,
+   "v": "6edd59e428b845f390cb57349530f81f"
+  },
+  "c04_catcher_tz6ob1": {
+   "s": 2.743,
+   "v": "6edd59e428b845f390cb57349530f81f"
+  },
+  "c04_catcher_15tj51d": {
+   "s": 1.881,
+   "v": "6edd59e428b845f390cb57349530f81f"
+  },
+  "c04_catcher_j38fby": {
+   "s": 3.997,
+   "v": "6edd59e428b845f390cb57349530f81f"
+  },
+  "c04_catcher_b7h0bn": {
+   "s": 2.09,
+   "v": "6edd59e428b845f390cb57349530f81f"
+  },
+  "c04_catcher_r2014n": {
+   "s": 1.672,
+   "v": "6edd59e428b845f390cb57349530f81f"
+  },
+  "c04_jonah_14hi0m": {
+   "s": 1.28,
+   "v": "f983ef416c87413f986e1a5a000c385e"
+  },
+  "c04_jonah_27bior": {
+   "s": 4.153,
+   "v": "f983ef416c87413f986e1a5a000c385e"
+  },
+  "c04_jonah_xswesu": {
+   "s": 3.03,
+   "v": "f983ef416c87413f986e1a5a000c385e"
+  },
+  "c04_jonah_y3u20l": {
+   "s": 2.9,
+   "v": "f983ef416c87413f986e1a5a000c385e"
+  },
+  "c04_jonah_1ddbmq5": {
+   "s": 4.989,
+   "v": "f983ef416c87413f986e1a5a000c385e"
+  },
+  "c04_jonah_bts3ms": {
+   "s": 2.821,
+   "v": "f983ef416c87413f986e1a5a000c385e"
+  },
+  "c04_jonah_1ajlojf": {
+   "s": 2.456,
+   "v": "f983ef416c87413f986e1a5a000c385e"
+  },
+  "c04_jonah_997gdh": {
+   "s": 1.123,
+   "v": "f983ef416c87413f986e1a5a000c385e"
+  },
+  "c04_jonah_17up6dr": {
+   "s": 1.28,
+   "v": "f983ef416c87413f986e1a5a000c385e"
+  },
+  "c04_jonah_195hcue": {
+   "s": 3.814,
+   "v": "f983ef416c87413f986e1a5a000c385e"
+  },
+  "mose4_1h9o26n": {
+   "s": 7.105,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_6fm85n": {
+   "s": 1.959,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_1ts4iio": {
+   "s": 6.426,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_9zfdam": {
+   "s": 4.937,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_vqg20o": {
+   "s": 4.127,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_vbddg1": {
+   "s": 3.082,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_tvex6t": {
+   "s": 3.396,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_w76wc7": {
+   "s": 5.146,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_88p5m5": {
+   "s": 7.34,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_1sb0z7l": {
+   "s": 4.545,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_jwodci": {
+   "s": 4.911,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_15pchpr": {
+   "s": 5.277,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_dp0d0b": {
+   "s": 5.538,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_unhinu": {
+   "s": 2.56,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_17fj4t0": {
+   "s": 5.878,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_1ke8hw2": {
+   "s": 5.721,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_1sotd8d": {
+   "s": 4.441,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_6r465d": {
+   "s": 5.851,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_1o8a25e": {
+   "s": 1.646,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_yuymzc": {
+   "s": 1.985,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_1ea0mmd": {
+   "s": 2.847,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_p3jzcx": {
+   "s": 6.713,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_1jvwutb": {
+   "s": 1.802,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_1h59cdh": {
+   "s": 3.213,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_os20x4": {
+   "s": 1.776,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "c04_lydia_1auw016": {
+   "s": 4.415,
+   "v": "ac23b666ac6149839d350ab4af7e4979"
+  },
+  "c04_lydia_19wmjxh": {
+   "s": 5.564,
+   "v": "ac23b666ac6149839d350ab4af7e4979"
+  },
+  "c04_lydia_9dtdm4": {
+   "s": 5.172,
+   "v": "ac23b666ac6149839d350ab4af7e4979"
+  },
+  "c04_lydia_4aqm7u": {
+   "s": 5.773,
+   "v": "ac23b666ac6149839d350ab4af7e4979"
+  },
+  "c04_lydia_cf2mo8": {
+   "s": 3.239,
+   "v": "ac23b666ac6149839d350ab4af7e4979"
+  },
+  "c04_lydia_1rnu2qx": {
+   "s": 7.288,
+   "v": "ac23b666ac6149839d350ab4af7e4979"
+  },
+  "c04_lydia_de5fg2": {
+   "s": 2.691,
+   "v": "ac23b666ac6149839d350ab4af7e4979"
+  },
+  "c04_lydia_hkblpv": {
+   "s": 6.322,
+   "v": "ac23b666ac6149839d350ab4af7e4979"
+  },
+  "c04_lydia_1g6bjju": {
+   "s": 3.056,
+   "v": "ac23b666ac6149839d350ab4af7e4979"
+  },
+  "c04_lydia_kjt03x": {
+   "s": 2.691,
+   "v": "ac23b666ac6149839d350ab4af7e4979"
+  },
+  "c04_lydia_df99uy": {
+   "s": 4.31,
+   "v": "ac23b666ac6149839d350ab4af7e4979"
+  },
+  "c04_lydia_1rl9aeq": {
+   "s": 5.46,
+   "v": "ac23b666ac6149839d350ab4af7e4979"
+  },
+  "c04_lydia_pzxc09": {
+   "s": 1.881,
+   "v": "ac23b666ac6149839d350ab4af7e4979"
+  },
+  "c04_ruiz_1ckocwq": {
+   "s": 5.878,
+   "v": "272fd6f2918540a89349e380e034a402"
+  },
+  "c04_ruiz_41vj81": {
+   "s": 5.773,
+   "v": "272fd6f2918540a89349e380e034a402"
+  },
+  "c04_ruiz_cuhr99": {
+   "s": 2.482,
+   "v": "272fd6f2918540a89349e380e034a402"
+  },
+  "c04_ruiz_1e2i34w": {
+   "s": 4.807,
+   "v": "272fd6f2918540a89349e380e034a402"
+  },
+  "c04_ruiz_11ifpon": {
+   "s": 3.683,
+   "v": "272fd6f2918540a89349e380e034a402"
+  },
+  "c04_ruiz_1czjjnd": {
+   "s": 2.22,
+   "v": "272fd6f2918540a89349e380e034a402"
+  },
+  "c04_ruiz_1gvz7nn": {
+   "s": 4.989,
+   "v": "272fd6f2918540a89349e380e034a402"
+  },
+  "c04_ruiz_bzoi5a": {
+   "s": 1.228,
+   "v": "272fd6f2918540a89349e380e034a402"
+  },
+  "c04_ruiz_1fdunpi": {
+   "s": 2.664,
+   "v": "272fd6f2918540a89349e380e034a402"
+  },
+  "c04_ruiz_11cvoq7": {
+   "s": 4.989,
+   "v": "272fd6f2918540a89349e380e034a402"
+  },
+  "mose4_zan0d2": {
+   "s": 6.74,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_7vkz14": {
+   "s": 0.888,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_1d4t50w": {
+   "s": 8.098,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_q98nxm": {
+   "s": 1.228,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_iklw6z": {
+   "s": 5.146,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_12cq60s": {
+   "s": 1.202,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_1v1i94r": {
+   "s": 1.019,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_6u7obu": {
+   "s": 3.291,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_47dejl": {
+   "s": 4.519,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_1vjwv3i": {
+   "s": 5.146,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_tpliwe": {
+   "s": 4.989,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_1gd6gfw": {
+   "s": 1.593,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_1q3019u": {
+   "s": 2.194,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_13kxvpm": {
+   "s": 3.109,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_1fvkb2": {
+   "s": 6.008,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_ntcbbd": {
+   "s": 5.303,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "mose4_13hiejh": {
+   "s": 4.859,
+   "v": "b347db033a6549378b48d00acb0d06cd"
+  },
+  "c04_flynn_1nb3k4m": {
+   "s": 3.082,
+   "v": "be9ce4282d8e414daad6fa1797f1cee8"
+  },
+  "c04_flynn_1n4a6ht": {
+   "s": 3.553,
+   "v": "be9ce4282d8e414daad6fa1797f1cee8"
+  },
+  "c04_flynn_vced7h": {
+   "s": 6.191,
+   "v": "be9ce4282d8e414daad6fa1797f1cee8"
+  },
+  "c04_flynn_1pdbpuh": {
+   "s": 4.989,
+   "v": "be9ce4282d8e414daad6fa1797f1cee8"
+  },
+  "c04_flynn_1ymzaop": {
+   "s": 3.239,
+   "v": "be9ce4282d8e414daad6fa1797f1cee8"
+  },
+  "c04_flynn_pwhu9y": {
+   "s": 3.866,
+   "v": "be9ce4282d8e414daad6fa1797f1cee8"
+  },
+  "c04_flynn_1m6jzt": {
+   "s": 3.213,
+   "v": "be9ce4282d8e414daad6fa1797f1cee8"
+  },
+  "c04_flynn_w9lkxe": {
+   "s": 5.146,
+   "v": "be9ce4282d8e414daad6fa1797f1cee8"
+  },
+  "c04_flynn_156j17t": {
+   "s": 2.247,
+   "v": "be9ce4282d8e414daad6fa1797f1cee8"
+  },
+  "c04_flynn_1jqxhmo": {
+   "s": 3.709,
+   "v": "be9ce4282d8e414daad6fa1797f1cee8"
+  },
+  "c04_flynn_2fhjvc": {
+   "s": 3.579,
+   "v": "be9ce4282d8e414daad6fa1797f1cee8"
+  },
+  "c04_flynn_q9valz": {
+   "s": 3.161,
+   "v": "be9ce4282d8e414daad6fa1797f1cee8"
+  },
+  "c04_margit_i4rqaa": {
+   "s": 3.866,
+   "v": "2cb3eee641694eb5a11861d0f4a1d494"
+  },
+  "c04_margit_vhejzz": {
+   "s": 4.023,
+   "v": "2cb3eee641694eb5a11861d0f4a1d494"
+  },
+  "c04_margit_1xsg1d4": {
+   "s": 3.161,
+   "v": "2cb3eee641694eb5a11861d0f4a1d494"
+  },
+  "c04_margit_1gs22eq": {
+   "s": 1.541,
+   "v": "2cb3eee641694eb5a11861d0f4a1d494"
+  },
+  "hero_boy_gl98mk": {
+   "s": 1.881,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1qx2ah0": {
+   "s": 1.907,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1f15lou": {
+   "s": 1.228,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_60v2j6": {
+   "s": 1.176,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1uxvclj": {
+   "s": 1.071,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_gpj80y": {
+   "s": 0.862,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1mlztap": {
+   "s": 1.045,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1wuwtd3": {
+   "s": 0.601,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_eis6t8": {
+   "s": 1.019,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_vc5crn": {
+   "s": 1.306,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1my0q5b": {
+   "s": 1.097,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_14ahrf4": {
+   "s": 1.567,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_c7n01m": {
+   "s": 0.705,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_p36ope": {
+   "s": 1.829,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1s0bxbv": {
+   "s": 0.862,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_ccpzfz": {
+   "s": 1.802,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_17xl8f7": {
+   "s": 1.489,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1obx5i1": {
+   "s": 1.437,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_bry7tl": {
+   "s": 0.914,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1qjgs9i": {
+   "s": 1.202,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1nsbbs5": {
+   "s": 1.097,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1s56s45": {
+   "s": 3.5,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_ovy7b4": {
+   "s": 1.959,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_x2355j": {
+   "s": 2.351,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_sw98zp": {
+   "s": 0.758,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_vsrjmh": {
+   "s": 2.638,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_qdgwe6": {
+   "s": 1.541,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_x3dqdy": {
+   "s": 1.776,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_fl2o9o": {
+   "s": 1.437,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1wvax2z": {
+   "s": 0.836,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1li3en7": {
+   "s": 2.142,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_129zz89": {
+   "s": 1.437,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_u79nn6": {
+   "s": 1.384,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_6c7hi3": {
+   "s": 1.358,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_149wwrj": {
+   "s": 0.993,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1odj8o6": {
+   "s": 2.612,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1iruapx": {
+   "s": 1.855,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_rs6d1b": {
+   "s": 1.698,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_14yz66b": {
+   "s": 1.28,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_14ryjt2": {
+   "s": 1.123,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_19y4h1s": {
+   "s": 1.411,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_18yjzmp": {
+   "s": 3.422,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1dbzhqy": {
+   "s": 1.306,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1remuvr": {
+   "s": 0.705,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_4u56er": {
+   "s": 1.071,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_v7t3c9": {
+   "s": 1.646,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1wgza4x": {
+   "s": 0.836,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1u2ua8k": {
+   "s": 1.358,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1wbrhc": {
+   "s": 1.149,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_cs2y81": {
+   "s": 1.228,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_10xk1jz": {
+   "s": 0.94,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_11dcjb2": {
+   "s": 0.496,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1fesgju": {
+   "s": 1.489,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_8k8s6w": {
+   "s": 2.116,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_8vpxbg": {
+   "s": 3.657,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_7xg7f7": {
+   "s": 1.045,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_19i3zia": {
+   "s": 0.679,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1gy5tvr": {
+   "s": 1.411,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1ygiuo1": {
+   "s": 1.332,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_ml6hws": {
+   "s": 1.123,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_avc2qa": {
+   "s": 1.306,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_10rak26": {
+   "s": 1.881,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_2u0xgz": {
+   "s": 1.384,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_girl_135sr90": {
+   "s": 2.377,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_db9mak": {
+   "s": 2.22,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1kkfzae": {
+   "s": 1.541,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_xysiwq": {
+   "s": 1.332,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_8buczj": {
+   "s": 1.28,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_39z1a2": {
+   "s": 0.993,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_oe9v89": {
+   "s": 1.358,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_y9cb8v": {
+   "s": 0.679,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_9x7hvo": {
+   "s": 1.176,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1f34f9n": {
+   "s": 1.567,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_x11xyf": {
+   "s": 1.306,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_12rowfc": {
+   "s": 1.829,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_idjdya": {
+   "s": 0.784,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_h5f1l6": {
+   "s": 2.22,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_18iw5sz": {
+   "s": 0.993,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1g9q89z": {
+   "s": 1.959,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1hiilq3": {
+   "s": 1.959,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1jgzowx": {
+   "s": 1.62,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1lvoss1": {
+   "s": 1.123,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_us8ita": {
+   "s": 1.463,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1vlm48t": {
+   "s": 1.202,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_hvtljh": {
+   "s": 4.023,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_zdmb6w": {
+   "s": 2.482,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1fhqncf": {
+   "s": 2.717,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1wq0k19": {
+   "s": 0.888,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1ntm8c1": {
+   "s": 3.03,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1lr16ye": {
+   "s": 1.907,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_lokin2": {
+   "s": 2.038,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1lazxb8": {
+   "s": 1.75,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_12t2p83": {
+   "s": 0.967,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_54xwfv": {
+   "s": 2.325,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_9dw1j5": {
+   "s": 1.541,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_12qhr56": {
+   "s": 1.541,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1ng7as3": {
+   "s": 1.62,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1k6x4pz": {
+   "s": 1.149,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_nc7yvy": {
+   "s": 3.004,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1q5j7lp": {
+   "s": 2.142,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_48ebjr": {
+   "s": 1.907,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_fvc9tn": {
+   "s": 1.437,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_13gm0ha": {
+   "s": 1.254,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_v2oaw8": {
+   "s": 1.593,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1ojgf0p": {
+   "s": 3.814,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_ojfyoy": {
+   "s": 1.384,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_185jnvj": {
+   "s": 0.914,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1rhl6ij": {
+   "s": 1.254,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_ynog0x": {
+   "s": 1.881,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_ffdeeh": {
+   "s": 0.94,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_2ukkik": {
+   "s": 1.62,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1sdbil4": {
+   "s": 1.332,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1664l95": {
+   "s": 1.411,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_17fmq6v": {
+   "s": 1.097,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_7ogoba": {
+   "s": 0.653,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_jymh76": {
+   "s": 1.62,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1c2r34w": {
+   "s": 2.377,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_143jw2s": {
+   "s": 4.101,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1o87xwr": {
+   "s": 1.202,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1aeh47e": {
+   "s": 0.758,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_14xondr": {
+   "s": 1.463,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_ozv61l": {
+   "s": 1.515,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1qxv8f8": {
+   "s": 1.28,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1rdhk1m": {
+   "s": 1.593,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_17r09g6": {
+   "s": 1.985,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_4hibi3": {
+   "s": 1.489,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "townsfolk_f_op3a41": {
+   "s": 5.512,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_nt36bz": {
+   "s": 1.149,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_zge4a7": {
+   "s": 5.224,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_o8pfew": {
+   "s": 3.239,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_11zond4": {
+   "s": 1.959,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_1oq5j8v": {
+   "s": 4.049,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_1ilg9gi": {
+   "s": 4.885,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_r1134k": {
+   "s": 3.396,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_4n9a49": {
+   "s": 0.967,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "narrator_shimsq": {
+   "s": 6.975,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_18v5xe9": {
+   "s": 9.822,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_18t5jlz": {
+   "s": 7.837,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1pvljfi": {
+   "s": 2.638,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_n4his1": {
+   "s": 9.613,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_10lo4lp": {
+   "s": 5.303,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1sp8brf": {
+   "s": 10.736,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_gbpmgp": {
+   "s": 6.687,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_c02c2m": {
+   "s": 4.728,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_iali1w": {
+   "s": 7.053,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1y3m2qq": {
+   "s": 11.494,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1togf4b": {
+   "s": 7.602,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_9w2lmx": {
+   "s": 9.639,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_2y3odh": {
+   "s": 5.982,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1l4fj51": {
+   "s": 7.445,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_4vd9os": {
+   "s": 6.818,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "townsfolk_i0mlrp": {
+   "s": 3.03,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_19tl9fk": {
+   "s": 3.422,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_1kdc7fg": {
+   "s": 3.631,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_egckqz": {
+   "s": 2.769,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_ru4m3n": {
+   "s": 2.847,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_3784ak": {
+   "s": 3.448,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_oy5hvm": {
+   "s": 3.422,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_kruwpd": {
+   "s": 2.769,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_vzej64": {
+   "s": 2.873,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_ei4e2c": {
+   "s": 3.631,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_1b9bs50": {
+   "s": 2.926,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_11h9m9e": {
+   "s": 4.023,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_zc5cjm": {
+   "s": 3.056,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_1ck44f2": {
+   "s": 4.023,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_14octcq": {
+   "s": 2.429,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_sq2hs": {
+   "s": 2.847,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_1kt0sud": {
+   "s": 3.422,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_193ami4": {
+   "s": 2.873,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_1ocyxwz": {
+   "s": 3.448,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_rz6g18": {
+   "s": 2.038,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_1a8118k": {
+   "s": 3.84,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_11uprc4": {
+   "s": 2.638,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_11tkg0y": {
+   "s": 3.422,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_viuuma": {
+   "s": 3.318,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_jnxgew": {
+   "s": 2.638,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_1b9gpmd": {
+   "s": 1.123,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_1lizbzj": {
+   "s": 2.926,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_1019tdf": {
+   "s": 1.541,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_17uwaz": {
+   "s": 3.37,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_wgauoc": {
+   "s": 1.071,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_fehq7n": {
+   "s": 2.769,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_1n1k6uu": {
+   "s": 4.31,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_bjndsp": {
+   "s": 2.247,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_f_1a6s97e": {
+   "s": 3.448,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_1nzdlr9": {
+   "s": 3.736,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_zq2v4p": {
+   "s": 3.866,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_8vovgg": {
+   "s": 2.952,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_35vwbk": {
+   "s": 3.004,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_17bea99": {
+   "s": 3.788,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_47yezn": {
+   "s": 3.788,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_140mc8q": {
+   "s": 3.161,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_br772h": {
+   "s": 3.344,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_ixym6z": {
+   "s": 3.971,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_7ukn5j": {
+   "s": 3.004,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_whuexr": {
+   "s": 4.336,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_1qbmlzx": {
+   "s": 3.318,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_t2z9sd": {
+   "s": 4.389,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_1gagsdt": {
+   "s": 2.638,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_1j1dltf": {
+   "s": 3.056,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_j1vkn6": {
+   "s": 3.762,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_4iid19": {
+   "s": 2.9,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_1e4tvgs": {
+   "s": 3.631,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_1sklgsn": {
+   "s": 2.09,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_cxcmmb": {
+   "s": 3.814,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_1xnebmv": {
+   "s": 2.978,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_1fpn6tn": {
+   "s": 3.631,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_1difb61": {
+   "s": 3.474,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_8z3yd7": {
+   "s": 3.082,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_18c38i3": {
+   "s": 4.624,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_19d8a3z": {
+   "s": 3.213,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_11m86b2": {
+   "s": 3.448,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_cw38oa": {
+   "s": 3.736,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_1s26xi9": {
+   "s": 3.579,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_14gnqhe": {
+   "s": 2.534,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_f_13sltlg": {
+   "s": 2.351,
+   "v": "b47bb94bf3ce42b2a7643c31af62c553"
+  },
+  "townsfolk_1dismdz": {
+   "s": 3.265,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_vix6pg": {
+   "s": 2.56,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_jg5gt0": {
+   "s": 1.672,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_1s2t7ob": {
+   "s": 1.358,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_1j7008r": {
+   "s": 1.045,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_qbc5ve": {
+   "s": 3.84,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_1gmuha6": {
+   "s": 1.724,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_12k9yef": {
+   "s": 3.657,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_1gcjl6w": {
+   "s": 0.94,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_1nb5jk5": {
+   "s": 1.411,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_ejj7eb": {
+   "s": 2.56,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_ioxajq": {
+   "s": 2.56,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_18p6gub": {
+   "s": 1.437,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_1tmdlo": {
+   "s": 3.213,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_1qwdpih": {
+   "s": 2.325,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_1x10tlz": {
+   "s": 2.247,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_w90d6g": {
+   "s": 3.579,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "townsfolk_a9dtou": {
+   "s": 4.101,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "c05_doyle_1h0kf70": {
+   "s": 2.9,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "c05_doyle_otzkhp": {
+   "s": 4.859,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "c05_doyle_10mb8k8": {
+   "s": 4.415,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "c05_doyle_1xd8jg8": {
+   "s": 4.676,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "c05_doyle_u5xylp": {
+   "s": 2.612,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "c05_doyle_1y5rcax": {
+   "s": 3.788,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "c05_doyle_3l3mu4": {
+   "s": 0.862,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "c05_doyle_1f3vrpg": {
+   "s": 5.616,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "c05_doyle_1x35wg7": {
+   "s": 4.258,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "c05_doyle_1d0ziqr": {
+   "s": 2.9,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "c05_doyle_mns29n": {
+   "s": 2.194,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "c05_doyle_1i3y23x": {
+   "s": 4.545,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "c05_doyle_x25i12": {
+   "s": 3.37,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "stroud5_1yivkjm": {
+   "s": 4.206,
+   "v": "acbc93229cde47bfb1353667fb084d3c"
+  },
+  "stroud5_t40xhm": {
+   "s": 6.478,
+   "v": "acbc93229cde47bfb1353667fb084d3c"
+  },
+  "stroud5_1s6lef4": {
+   "s": 5.172,
+   "v": "acbc93229cde47bfb1353667fb084d3c"
+  },
+  "stroud5_1f1m86a": {
+   "s": 3.082,
+   "v": "acbc93229cde47bfb1353667fb084d3c"
+  },
+  "stroud5_1bdq71j": {
+   "s": 2.142,
+   "v": "acbc93229cde47bfb1353667fb084d3c"
+  },
+  "stroud5_14lw0i0": {
+   "s": 6.243,
+   "v": "acbc93229cde47bfb1353667fb084d3c"
+  },
+  "stroud5_r43riz": {
+   "s": 5.251,
+   "v": "acbc93229cde47bfb1353667fb084d3c"
+  },
+  "stroud5_wavhvs": {
+   "s": 3.866,
+   "v": "acbc93229cde47bfb1353667fb084d3c"
+  },
+  "stroud5_cyhusy": {
+   "s": 3.135,
+   "v": "acbc93229cde47bfb1353667fb084d3c"
+  },
+  "stroud5_1oze8hu": {
+   "s": 4.258,
+   "v": "acbc93229cde47bfb1353667fb084d3c"
+  },
+  "stroud5_103ym5k": {
+   "s": 3.971,
+   "v": "acbc93229cde47bfb1353667fb084d3c"
+  },
+  "stroud5_vz6rrn": {
+   "s": 6.583,
+   "v": "acbc93229cde47bfb1353667fb084d3c"
+  },
+  "stroud5_11jj1l5": {
+   "s": 4.127,
+   "v": "acbc93229cde47bfb1353667fb084d3c"
+  },
+  "c05_dunn_hjahxf": {
+   "s": 7.758,
+   "v": "75759b91a7044f9999e8967b19895e15"
+  },
+  "c05_dunn_1pbboy0": {
+   "s": 4.78,
+   "v": "75759b91a7044f9999e8967b19895e15"
+  },
+  "c05_dunn_1uzqn55": {
+   "s": 4.101,
+   "v": "75759b91a7044f9999e8967b19895e15"
+  },
+  "c05_dunn_mz62mf": {
+   "s": 3.814,
+   "v": "75759b91a7044f9999e8967b19895e15"
+  },
+  "c05_dunn_1pajgek": {
+   "s": 4.232,
+   "v": "75759b91a7044f9999e8967b19895e15"
+  },
+  "c05_dunn_wddkmv": {
+   "s": 5.224,
+   "v": "75759b91a7044f9999e8967b19895e15"
+  },
+  "c05_dunn_170vgsm": {
+   "s": 1.019,
+   "v": "75759b91a7044f9999e8967b19895e15"
+  },
+  "c05_wes_y57hhz": {
+   "s": 3.553,
+   "v": "13c8817b96094b229832897ce6432f86"
+  },
+  "c05_wes_141q4u": {
+   "s": 2.769,
+   "v": "13c8817b96094b229832897ce6432f86"
+  },
+  "c05_wes_1rr2a4a": {
+   "s": 5.851,
+   "v": "13c8817b96094b229832897ce6432f86"
+  },
+  "c05_wes_1eab24j": {
+   "s": 5.381,
+   "v": "13c8817b96094b229832897ce6432f86"
+  },
+  "c05_wes_1sxzdy3": {
+   "s": 2.952,
+   "v": "13c8817b96094b229832897ce6432f86"
+  },
+  "c05_wes_eal4n5": {
+   "s": 1.254,
+   "v": "13c8817b96094b229832897ce6432f86"
+  },
+  "c05_wes_190ccby": {
+   "s": 3.03,
+   "v": "13c8817b96094b229832897ce6432f86"
+  },
+  "c05_wes_q5l5sb": {
+   "s": 3.004,
+   "v": "13c8817b96094b229832897ce6432f86"
+  },
+  "c05_wes_1feocwe": {
+   "s": 1.463,
+   "v": "13c8817b96094b229832897ce6432f86"
+  },
+  "elder5_ewecvf": {
+   "s": 4.127,
+   "v": "a68e1c5e094b4531a62b0d933e0e8769"
+  },
+  "elder5_98wzgj": {
+   "s": 6.687,
+   "v": "a68e1c5e094b4531a62b0d933e0e8769"
+  },
+  "elder5_azvik6": {
+   "s": 4.519,
+   "v": "a68e1c5e094b4531a62b0d933e0e8769"
+  },
+  "elder5_1g9kw65": {
+   "s": 7.314,
+   "v": "a68e1c5e094b4531a62b0d933e0e8769"
+  },
+  "elder5_1gumd29": {
+   "s": 1.672,
+   "v": "a68e1c5e094b4531a62b0d933e0e8769"
+  },
+  "elder5_1mwypjk": {
+   "s": 5.094,
+   "v": "a68e1c5e094b4531a62b0d933e0e8769"
+  },
+  "elder5_bned7u": {
+   "s": 4.493,
+   "v": "a68e1c5e094b4531a62b0d933e0e8769"
+  },
+  "elder5_74wky": {
+   "s": 3.527,
+   "v": "a68e1c5e094b4531a62b0d933e0e8769"
+  },
+  "elder5_i8ax6d": {
+   "s": 4.859,
+   "v": "a68e1c5e094b4531a62b0d933e0e8769"
+  },
+  "elder5_1yd7tjq": {
+   "s": 4.362,
+   "v": "a68e1c5e094b4531a62b0d933e0e8769"
+  },
+  "elder5_qn2xj9": {
+   "s": 5.198,
+   "v": "a68e1c5e094b4531a62b0d933e0e8769"
+  },
+  "elder5_12c6aep": {
+   "s": 5.172,
+   "v": "a68e1c5e094b4531a62b0d933e0e8769"
+  },
+  "elder5_2lbgr6": {
+   "s": 2.09,
+   "v": "a68e1c5e094b4531a62b0d933e0e8769"
+  },
+  "elder5_1lyc9jb": {
+   "s": 5.172,
+   "v": "a68e1c5e094b4531a62b0d933e0e8769"
+  },
+  "elder5_15lo22r": {
+   "s": 2.456,
+   "v": "a68e1c5e094b4531a62b0d933e0e8769"
+  },
+  "elder5_180je1v": {
+   "s": 3.161,
+   "v": "a68e1c5e094b4531a62b0d933e0e8769"
+  },
+  "elder5_hzf35t": {
+   "s": 4.049,
+   "v": "a68e1c5e094b4531a62b0d933e0e8769"
+  },
+  "elder5_ua9s8i": {
+   "s": 3.082,
+   "v": "a68e1c5e094b4531a62b0d933e0e8769"
+  },
+  "elder5_te6qpf": {
+   "s": 5.982,
+   "v": "a68e1c5e094b4531a62b0d933e0e8769"
+  },
+  "elder5_ir93d5": {
+   "s": 3.971,
+   "v": "a68e1c5e094b4531a62b0d933e0e8769"
+  },
+  "elder5_1fyi01s": {
+   "s": 5.277,
+   "v": "a68e1c5e094b4531a62b0d933e0e8769"
+  },
+  "mose5_bvylw3": {
+   "s": 4.728,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_1kyj7cw": {
+   "s": 3.109,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_1dnr2k3": {
+   "s": 3.683,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_1l93muy": {
+   "s": 1.358,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_1hanv86": {
+   "s": 4.101,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_nvv4ja": {
+   "s": 4.467,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_hnx1am": {
+   "s": 6.06,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_1exirzs": {
+   "s": 5.904,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_13ak1er": {
+   "s": 4.571,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_17e6uq3": {
+   "s": 3.788,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_dd0u2f": {
+   "s": 3.056,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_hwmfz4": {
+   "s": 1.829,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_409p10": {
+   "s": 2.011,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_d62b0s": {
+   "s": 5.433,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_mibklb": {
+   "s": 5.146,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_3aj73j": {
+   "s": 1.959,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_11tqt4u": {
+   "s": 4.598,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_1frw4zq": {
+   "s": 1.202,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_85nw1q": {
+   "s": 2.09,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_1jfelb0": {
+   "s": 3.422,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_1cp7hkj": {
+   "s": 1.515,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_1w5doez": {
+   "s": 3.762,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_521l2k": {
+   "s": 4.389,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_iiwmby": {
+   "s": 5.799,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_bqt6h3": {
+   "s": 4.807,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_naactl": {
+   "s": 3.396,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "c05_crane_6t9k5v": {
+   "s": 2.691,
+   "v": "b1b4f30bc0f04d1ea366f0c209a0ed5f"
+  },
+  "c05_crane_d7seoe": {
+   "s": 3.396,
+   "v": "b1b4f30bc0f04d1ea366f0c209a0ed5f"
+  },
+  "c05_doyle_nxj1r8": {
+   "s": 3.892,
+   "v": "3fdb457debb744ca9cfe9e2ce99a2deb"
+  },
+  "c05_dinah_1wddss8": {
+   "s": 2.926,
+   "v": "7120c18aa277469483becf66310a4192"
+  },
+  "c05_dinah_90jeql": {
+   "s": 5.538,
+   "v": "7120c18aa277469483becf66310a4192"
+  },
+  "c05_dinah_1w9i5er": {
+   "s": 4.023,
+   "v": "7120c18aa277469483becf66310a4192"
+  },
+  "c05_dinah_cuhri0": {
+   "s": 4.676,
+   "v": "7120c18aa277469483becf66310a4192"
+  },
+  "c05_dinah_1q0jfhh": {
+   "s": 4.911,
+   "v": "7120c18aa277469483becf66310a4192"
+  },
+  "c05_dinah_1f74k3a": {
+   "s": 2.717,
+   "v": "7120c18aa277469483becf66310a4192"
+  },
+  "c05_dinah_s2cezh": {
+   "s": 2.064,
+   "v": "7120c18aa277469483becf66310a4192"
+  },
+  "c05_dinah_1els9tx": {
+   "s": 4.232,
+   "v": "7120c18aa277469483becf66310a4192"
+  },
+  "c05_dinah_17opun8": {
+   "s": 3.5,
+   "v": "7120c18aa277469483becf66310a4192"
+  },
+  "c05_dinah_161jeox": {
+   "s": 3.109,
+   "v": "7120c18aa277469483becf66310a4192"
+  },
+  "c05_dinah_134dt5h": {
+   "s": 3.683,
+   "v": "7120c18aa277469483becf66310a4192"
+  },
+  "c05_dinah_krwqlo": {
+   "s": 2.377,
+   "v": "7120c18aa277469483becf66310a4192"
+  },
+  "c05_hale_1qbdx8j": {
+   "s": 6.949,
+   "v": "ba875f2fb2ea4a4e9b175821014984b6"
+  },
+  "c05_hale_1jo1il3": {
+   "s": 4.18,
+   "v": "ba875f2fb2ea4a4e9b175821014984b6"
+  },
+  "c05_hale_1t7gg4f": {
+   "s": 5.616,
+   "v": "ba875f2fb2ea4a4e9b175821014984b6"
+  },
+  "c05_hale_n6tr75": {
+   "s": 4.911,
+   "v": "ba875f2fb2ea4a4e9b175821014984b6"
+  },
+  "c05_hale_4qt6y1": {
+   "s": 2.873,
+   "v": "ba875f2fb2ea4a4e9b175821014984b6"
+  },
+  "c05_hale_1awpqiu": {
+   "s": 4.989,
+   "v": "ba875f2fb2ea4a4e9b175821014984b6"
+  },
+  "mose5_1e6px20": {
+   "s": 3.84,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_13nbdyo": {
+   "s": 1.776,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_18qixvx": {
+   "s": 3.004,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_8agdjh": {
+   "s": 3.03,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_kmpsfr": {
+   "s": 2.142,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_1or3dm5": {
+   "s": 3.5,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_p6hmho": {
+   "s": 3.918,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_108yw5c": {
+   "s": 4.702,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_tdjsqi": {
+   "s": 2.038,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_yyrs24": {
+   "s": 5.486,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_14poc38": {
+   "s": 4.702,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "mose5_1l3247l": {
+   "s": 1.306,
+   "v": "8634617958764b539e0cdd5eb6c7723e"
+  },
+  "c05_ellen_1gthz5x": {
+   "s": 4.389,
+   "v": "ffe058c27068460a87f65335867c51d1"
+  },
+  "c05_ellen_9uzpim": {
+   "s": 4.467,
+   "v": "ffe058c27068460a87f65335867c51d1"
+  },
+  "c05_ellen_8ugw7d": {
+   "s": 3.788,
+   "v": "ffe058c27068460a87f65335867c51d1"
+  },
+  "c05_ellen_13mqv8r": {
+   "s": 3.109,
+   "v": "ffe058c27068460a87f65335867c51d1"
+  },
+  "c05_ellen_1ve6587": {
+   "s": 2.482,
+   "v": "ffe058c27068460a87f65335867c51d1"
+  },
+  "c05_ellen_hkaxkt": {
+   "s": 2.952,
+   "v": "ffe058c27068460a87f65335867c51d1"
+  },
+  "c05_ellen_177jr9x": {
+   "s": 4.336,
+   "v": "ffe058c27068460a87f65335867c51d1"
+  },
+  "c05_ellen_1gkh7zt": {
+   "s": 4.441,
+   "v": "ffe058c27068460a87f65335867c51d1"
+  },
+  "c05_ellen_140td33": {
+   "s": 3.762,
+   "v": "ffe058c27068460a87f65335867c51d1"
+  },
+  "c05_ellen_116590": {
+   "s": 4.807,
+   "v": "ffe058c27068460a87f65335867c51d1"
+  },
+  "c05_lutz_5d2pd7": {
+   "s": 5.042,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "c05_lutz_1hid7id": {
+   "s": 4.624,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "c05_lutz_1htqehe": {
+   "s": 4.232,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_1l784k": {
+   "s": 3.605,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_wc4ovk": {
+   "s": 2.351,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_1om0azr": {
+   "s": 2.116,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_1t9eho9": {
+   "s": 3.318,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_18myl7c": {
+   "s": 2.22,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_1mrf916": {
+   "s": 1.149,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_1qsne07": {
+   "s": 2.821,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_1ytusz8": {
+   "s": 2.795,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_vvot9e": {
+   "s": 3.187,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_mmkz4p": {
+   "s": 2.769,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_7trnl6": {
+   "s": 2.456,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_1uhx174": {
+   "s": 2.847,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_1eo59cs": {
+   "s": 2.299,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_180amk3": {
+   "s": 2.638,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_5fqbtf": {
+   "s": 3.03,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_vmfx44": {
+   "s": 2.194,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_1vqv9j1": {
+   "s": 2.299,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_1uhwh5a": {
+   "s": 2.769,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_h615uc": {
+   "s": 2.952,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_59yiap": {
+   "s": 3.265,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_1uhe68l": {
+   "s": 3.944,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_1h6jxii": {
+   "s": 2.717,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_pub4o7": {
+   "s": 3.553,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_1bxbdd6": {
+   "s": 3.03,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_4ggx6g": {
+   "s": 2.9,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_1qam3uk": {
+   "s": 1.019,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_122tuua": {
+   "s": 3.605,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_drz1mi": {
+   "s": 0.836,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_1vz05zp": {
+   "s": 2.247,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "townsfolk_zywur4": {
+   "s": 1.489,
+   "v": "89fe13ec21f54e40920c9a9c089d5ff3"
+  },
+  "narrator_9pfnn4": {
+   "s": 8.49,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_13ah1ex": {
+   "s": 4.859,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_q75hv9": {
+   "s": 7.837,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_10bkgfa": {
+   "s": 10.214,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_145acxm": {
+   "s": 7.967,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1hm3qco": {
+   "s": 8.15,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_937g6d": {
+   "s": 9.9,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_8ja0pg": {
+   "s": 7.158,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_cb5rj8": {
+   "s": 5.825,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1drb985": {
+   "s": 7.837,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_7omwl5": {
+   "s": 10.475,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_lne8u7": {
+   "s": 12.016,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_de3mju": {
+   "s": 7.628,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_9hrjcs": {
+   "s": 6.557,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_qg6r2f": {
+   "s": 3.788,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "townsfolk_18r66aa": {
+   "s": 1.515,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_164eyp9": {
+   "s": 1.202,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_13tnel9": {
+   "s": 2.038,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_gks8zx": {
+   "s": 1.541,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_txsz7c": {
+   "s": 2.926,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_1isev7b": {
+   "s": 3.396,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_g1jd86": {
+   "s": 1.254,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_p36zcg": {
+   "s": 2.325,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_1ft1zot": {
+   "s": 1.411,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_qk6nia": {
+   "s": 3.004,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_tqx4kz": {
+   "s": 1.75,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_lmb7im": {
+   "s": 1.985,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_vqvkia": {
+   "s": 3.291,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_1rwvf6u": {
+   "s": 1.202,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_3xwaop": {
+   "s": 1.724,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_175k4mx": {
+   "s": 2.064,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_tdkkix": {
+   "s": 2.325,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_1uzvmhk": {
+   "s": 2.168,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_1hlzib9": {
+   "s": 1.855,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_ftwlhj": {
+   "s": 1.437,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_o73crv": {
+   "s": 2.168,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_lfhjmn": {
+   "s": 1.829,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_o9zx16": {
+   "s": 1.776,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_12mebta": {
+   "s": 0.94,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_1tz0xm3": {
+   "s": 2.586,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_w1appb": {
+   "s": 1.881,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_ojfbjg": {
+   "s": 2.299,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_zmrnp2": {
+   "s": 2.142,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_1tb3r3q": {
+   "s": 4.336,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_r414rt": {
+   "s": 3.004,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_zvupa5": {
+   "s": 3.814,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_km42kz": {
+   "s": 1.384,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_1cn20nn": {
+   "s": 3.944,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_tjxiw0": {
+   "s": 0.94,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_n63ytj": {
+   "s": 3.788,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_1orw3jb": {
+   "s": 1.071,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_rdtwal": {
+   "s": 3.866,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_h8rhec": {
+   "s": 0.627,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_1rx7zm5": {
+   "s": 0.888,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_16rsazz": {
+   "s": 3.736,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_gtv6t9": {
+   "s": 2.717,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_1l3hmt8": {
+   "s": 3.318,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_1hubmrk": {
+   "s": 2.873,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_1a6qkje": {
+   "s": 2.351,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_wmxv4i": {
+   "s": 3.631,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "elder11_rghyfz": {
+   "s": 7.001,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "elder11_6jvmvp": {
+   "s": 5.433,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "elder11_1rplin1": {
+   "s": 6.322,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "elder11_1jf0eii": {
+   "s": 8.202,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "elder11_ogiyhp": {
+   "s": 5.094,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "elder11_ewnmiq": {
+   "s": 6.844,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "elder11_56il6r": {
+   "s": 2.952,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "elder11_lnckmj": {
+   "s": 2.821,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "elder11_poviy5": {
+   "s": 4.911,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "elder11_107o2es": {
+   "s": 0.784,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "elder11_va5hu5": {
+   "s": 5.12,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "elder11_145b2ad": {
+   "s": 3.03,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "elder11_ifd9o0": {
+   "s": 2.429,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "elder11_8jzpmd": {
+   "s": 2.691,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "elder11_ac4qrn": {
+   "s": 2.821,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "elder11_l2fr4u": {
+   "s": 0.705,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "elder11_101oct": {
+   "s": 6.139,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "elder11_todvk6": {
+   "s": 2.873,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "elder11_1v44we6": {
+   "s": 5.46,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "elder11_10zzze7": {
+   "s": 2.847,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "elder11_x7fhpe": {
+   "s": 2.717,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "elder11_6kfxec": {
+   "s": 0.784,
+   "v": "86cf55e5b676467687ecb56d9966c2a6"
+  },
+  "townsfolk_f_bmjurh": {
+   "s": 1.411,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_fo6g6o": {
+   "s": 1.202,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_1nhemku": {
+   "s": 1.907,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_l6apm2": {
+   "s": 1.489,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_17dhzat": {
+   "s": 2.482,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_q8wm3g": {
+   "s": 3.004,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_146hvt3": {
+   "s": 1.123,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_kmgsb1": {
+   "s": 2.116,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_1ljbj0e": {
+   "s": 1.254,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_34pyjj": {
+   "s": 2.482,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_1x1px7k": {
+   "s": 1.646,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_3m1pd1": {
+   "s": 1.672,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_1q9g6xv": {
+   "s": 3.03,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_p6eqmz": {
+   "s": 1.149,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_nrk88s": {
+   "s": 1.437,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_1v5btck": {
+   "s": 1.776,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_wz0o0y": {
+   "s": 2.168,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_lucpvh": {
+   "s": 1.907,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_5lfr3u": {
+   "s": 1.567,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_1xw8512": {
+   "s": 1.228,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_692bnu": {
+   "s": 2.09,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_1bq3qg8": {
+   "s": 1.802,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_ut7fb5": {
+   "s": 1.672,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_1i01p4n": {
+   "s": 0.94,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_1bcahhg": {
+   "s": 2.142,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_1pr6h2o": {
+   "s": 3.344,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_1e9zihf": {
+   "s": 3.056,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_1ukugpn": {
+   "s": 2.142,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_1u18q7e": {
+   "s": 1.489,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_1eibzs0": {
+   "s": 3.213,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_fabekm": {
+   "s": 2.926,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_sfq3z8": {
+   "s": 1.959,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_6t4knz": {
+   "s": 4.101,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_3fa4qf": {
+   "s": 3.762,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_1a4ez2e": {
+   "s": 2.194,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_nbgc57": {
+   "s": 2.847,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_nnst5p": {
+   "s": 4.18,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_1b952vd": {
+   "s": 1.776,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_rr2esj": {
+   "s": 1.071,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_1hqis01": {
+   "s": 2.064,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "townsfolk_f_1kw3672": {
+   "s": 1.411,
+   "v": "7882b0ed0f2a4a30bb89170985d19edc"
+  },
+  "elder6_wu9tm8": {
+   "s": 4.702,
+   "v": "389037d7d2824a97a110e54e43942c15"
+  },
+  "elder6_13bzgle": {
+   "s": 6.296,
+   "v": "389037d7d2824a97a110e54e43942c15"
+  },
+  "elder6_cotzul": {
+   "s": 4.232,
+   "v": "389037d7d2824a97a110e54e43942c15"
+  },
+  "elder6_n997w1": {
+   "s": 5.303,
+   "v": "389037d7d2824a97a110e54e43942c15"
+  },
+  "elder6_1xgwsf6": {
+   "s": 4.989,
+   "v": "389037d7d2824a97a110e54e43942c15"
+  },
+  "elder6_el9j6k": {
+   "s": 3.239,
+   "v": "389037d7d2824a97a110e54e43942c15"
+  },
+  "elder6_1owcacj": {
+   "s": 6.165,
+   "v": "389037d7d2824a97a110e54e43942c15"
+  },
+  "elder6_13a7a7i": {
+   "s": 3.553,
+   "v": "389037d7d2824a97a110e54e43942c15"
+  },
+  "elder6_1jb2lq0": {
+   "s": 6.296,
+   "v": "389037d7d2824a97a110e54e43942c15"
+  },
+  "elder6_11koq25": {
+   "s": 1.254,
+   "v": "389037d7d2824a97a110e54e43942c15"
+  },
+  "elder6_17tj0f3": {
+   "s": 2.011,
+   "v": "389037d7d2824a97a110e54e43942c15"
+  },
+  "elder6_1obiwot": {
+   "s": 2.09,
+   "v": "389037d7d2824a97a110e54e43942c15"
+  },
+  "elder6_140ue0n": {
+   "s": 1.959,
+   "v": "389037d7d2824a97a110e54e43942c15"
+  },
+  "elder6_1si9ly7": {
+   "s": 5.747,
+   "v": "389037d7d2824a97a110e54e43942c15"
+  },
+  "elder6_1hgfxvt": {
+   "s": 2.717,
+   "v": "389037d7d2824a97a110e54e43942c15"
+  },
+  "elder6_1okcf0q": {
+   "s": 3.527,
+   "v": "389037d7d2824a97a110e54e43942c15"
+  },
+  "elder6_fqzv8y": {
+   "s": 3.187,
+   "v": "389037d7d2824a97a110e54e43942c15"
+  },
+  "elder6_bcwtdr": {
+   "s": 2.873,
+   "v": "389037d7d2824a97a110e54e43942c15"
+  },
+  "elder6_5tnvgs": {
+   "s": 3.553,
+   "v": "389037d7d2824a97a110e54e43942c15"
+  },
+  "elder6_1rw1bcp": {
+   "s": 1.228,
+   "v": "389037d7d2824a97a110e54e43942c15"
+  },
+  "elder6_10zw0dy": {
+   "s": 1.097,
+   "v": "389037d7d2824a97a110e54e43942c15"
+  },
+  "elder6_18ipzjw": {
+   "s": 5.068,
+   "v": "389037d7d2824a97a110e54e43942c15"
+  },
+  "elder6_1tntais": {
+   "s": 3.736,
+   "v": "389037d7d2824a97a110e54e43942c15"
+  },
+  "elder6_8eurk8": {
+   "s": 5.198,
+   "v": "389037d7d2824a97a110e54e43942c15"
+  },
+  "elder6_1k3n6i7": {
+   "s": 4.859,
+   "v": "389037d7d2824a97a110e54e43942c15"
+  },
+  "elder6_xb225v": {
+   "s": 3.579,
+   "v": "389037d7d2824a97a110e54e43942c15"
+  },
+  "stroud6_1dv25zq": {
+   "s": 4.754,
+   "v": "094e73cb70ee47778ed42e3599b519dc"
+  },
+  "stroud6_lzasd6": {
+   "s": 2.273,
+   "v": "094e73cb70ee47778ed42e3599b519dc"
+  },
+  "stroud6_wb9pqi": {
+   "s": 6.766,
+   "v": "094e73cb70ee47778ed42e3599b519dc"
+  },
+  "stroud6_14ku7yy": {
+   "s": 4.963,
+   "v": "094e73cb70ee47778ed42e3599b519dc"
+  },
+  "stroud6_1arlr1n": {
+   "s": 2.638,
+   "v": "094e73cb70ee47778ed42e3599b519dc"
+  },
+  "stroud6_1ouq6qx": {
+   "s": 4.127,
+   "v": "094e73cb70ee47778ed42e3599b519dc"
+  },
+  "c06_dutch_6fhce9": {
+   "s": 4.075,
+   "v": "43ef9f00cf0242c1acc011fdc80a902e"
+  },
+  "c06_dutch_1u2q1pg": {
+   "s": 5.042,
+   "v": "43ef9f00cf0242c1acc011fdc80a902e"
+  },
+  "c06_dutch_qwpquq": {
+   "s": 6.531,
+   "v": "43ef9f00cf0242c1acc011fdc80a902e"
+  },
+  "c06_dutch_zdp0t1": {
+   "s": 3.84,
+   "v": "43ef9f00cf0242c1acc011fdc80a902e"
+  },
+  "c06_dutch_a92cel": {
+   "s": 3.213,
+   "v": "43ef9f00cf0242c1acc011fdc80a902e"
+  },
+  "c06_dutch_djecn9": {
+   "s": 2.664,
+   "v": "43ef9f00cf0242c1acc011fdc80a902e"
+  },
+  "c06_dutch_f16au3": {
+   "s": 3.866,
+   "v": "43ef9f00cf0242c1acc011fdc80a902e"
+  },
+  "c06_dutch_1dp7qrw": {
+   "s": 2.873,
+   "v": "43ef9f00cf0242c1acc011fdc80a902e"
+  },
+  "c06_wing_ho8jzp": {
+   "s": 0.862,
+   "v": "e27c0811319145f7832b3c3508401ea5"
+  },
+  "c06_wing_169v1gl": {
+   "s": 4.702,
+   "v": "e27c0811319145f7832b3c3508401ea5"
+  },
+  "c06_wing_ur6g8q": {
+   "s": 3.082,
+   "v": "e27c0811319145f7832b3c3508401ea5"
+  },
+  "c06_wing_1az3rsd": {
+   "s": 5.381,
+   "v": "e27c0811319145f7832b3c3508401ea5"
+  },
+  "c06_wing_1dc4ub3": {
+   "s": 5.538,
+   "v": "e27c0811319145f7832b3c3508401ea5"
+  },
+  "c06_wing_876fnu": {
+   "s": 3.683,
+   "v": "e27c0811319145f7832b3c3508401ea5"
+  },
+  "c06_wing_dpffk5": {
+   "s": 2.769,
+   "v": "e27c0811319145f7832b3c3508401ea5"
+  },
+  "c06_wing_1yfq45": {
+   "s": 0.914,
+   "v": "e27c0811319145f7832b3c3508401ea5"
+  },
+  "c06_wing_1vzpxr": {
+   "s": 3.135,
+   "v": "e27c0811319145f7832b3c3508401ea5"
+  },
+  "c06_wing_1g0oyqa": {
+   "s": 4.519,
+   "v": "e27c0811319145f7832b3c3508401ea5"
+  },
+  "c06_wing_uccb3y": {
+   "s": 2.508,
+   "v": "e27c0811319145f7832b3c3508401ea5"
+  },
+  "c06_wing_181rw5j": {
+   "s": 2.717,
+   "v": "e27c0811319145f7832b3c3508401ea5"
+  },
+  "c06_wing_macjoe": {
+   "s": 6.008,
+   "v": "e27c0811319145f7832b3c3508401ea5"
+  },
+  "c06_wing_501ouq": {
+   "s": 3.318,
+   "v": "e27c0811319145f7832b3c3508401ea5"
+  },
+  "c06_wing_142bpvv": {
+   "s": 1.515,
+   "v": "e27c0811319145f7832b3c3508401ea5"
+  },
+  "c06_wing_1vzg5hv": {
+   "s": 4.023,
+   "v": "e27c0811319145f7832b3c3508401ea5"
+  },
+  "c06_wing_172tyf8": {
+   "s": 2.247,
+   "v": "e27c0811319145f7832b3c3508401ea5"
+  },
+  "c06_wing_q3wjdu": {
+   "s": 1.228,
+   "v": "e27c0811319145f7832b3c3508401ea5"
+  },
+  "c06_wing_rpehtc": {
+   "s": 4.127,
+   "v": "e27c0811319145f7832b3c3508401ea5"
+  },
+  "c06_petty_mhbbpe": {
+   "s": 4.101,
+   "v": "c3a0b2c232b04d0a81696a632aa14f29"
+  },
+  "c06_petty_98lnxa": {
+   "s": 4.78,
+   "v": "c3a0b2c232b04d0a81696a632aa14f29"
+  },
+  "c06_petty_hswpsa": {
+   "s": 1.881,
+   "v": "c3a0b2c232b04d0a81696a632aa14f29"
+  },
+  "c06_petty_rz5pi2": {
+   "s": 1.672,
+   "v": "c3a0b2c232b04d0a81696a632aa14f29"
+  },
+  "mose6_5fjz65": {
+   "s": 5.642,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_b5kolg": {
+   "s": 2.952,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_lrrqa": {
+   "s": 1.149,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_1ke0wym": {
+   "s": 3.318,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_12qcnuq": {
+   "s": 0.914,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_j9dk64": {
+   "s": 0.967,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_1yg0773": {
+   "s": 3.631,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_rfte73": {
+   "s": 3.814,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_1qhid7y": {
+   "s": 3.474,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_1vzi1v9": {
+   "s": 1.646,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_x9wgfz": {
+   "s": 1.306,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_so1x04": {
+   "s": 1.437,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_1ptifet": {
+   "s": 3.422,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_1172tfr": {
+   "s": 6.139,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_1gukpr2": {
+   "s": 2.638,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_1ror5fd": {
+   "s": 5.303,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_1ckwkxk": {
+   "s": 3.109,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_1f13dej": {
+   "s": 1.254,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_j4qptw": {
+   "s": 3.135,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_1uzij1o": {
+   "s": 3.239,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_nqlpek": {
+   "s": 2.456,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_vms6zr": {
+   "s": 1.384,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_1ah4piz": {
+   "s": 2.142,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_1pu9u1l": {
+   "s": 5.642,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_17psrl8": {
+   "s": 4.153,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_1hvo451": {
+   "s": 4.389,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_xouf4s": {
+   "s": 3.37,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_sv64ex": {
+   "s": 1.306,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_1imgbmr": {
+   "s": 1.881,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_4u5en": {
+   "s": 3.265,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_wj3okd": {
+   "s": 2.09,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_olev0m": {
+   "s": 0.705,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_rc55t": {
+   "s": 4.415,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_176k2w7": {
+   "s": 2.011,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "c06_anna_1dxy71t": {
+   "s": 5.329,
+   "v": "d17747d4522e4c3fb73aed8110f4df07"
+  },
+  "c06_anna_e6hu8j": {
+   "s": 4.937,
+   "v": "d17747d4522e4c3fb73aed8110f4df07"
+  },
+  "c06_anna_1pany7z": {
+   "s": 5.381,
+   "v": "d17747d4522e4c3fb73aed8110f4df07"
+  },
+  "c06_anna_kssk79": {
+   "s": 6.322,
+   "v": "d17747d4522e4c3fb73aed8110f4df07"
+  },
+  "c06_anna_1o3mqhx": {
+   "s": 5.198,
+   "v": "d17747d4522e4c3fb73aed8110f4df07"
+  },
+  "c06_anna_6mroz8": {
+   "s": 1.724,
+   "v": "d17747d4522e4c3fb73aed8110f4df07"
+  },
+  "c06_anna_t30w6l": {
+   "s": 2.691,
+   "v": "d17747d4522e4c3fb73aed8110f4df07"
+  },
+  "c06_anna_1obn7r6": {
+   "s": 2.795,
+   "v": "d17747d4522e4c3fb73aed8110f4df07"
+  },
+  "c06_anna_dklqpb": {
+   "s": 1.019,
+   "v": "d17747d4522e4c3fb73aed8110f4df07"
+  },
+  "c06_anna_14z2dvu": {
+   "s": 6.034,
+   "v": "d17747d4522e4c3fb73aed8110f4df07"
+  },
+  "c06_anna_1n19b25": {
+   "s": 5.068,
+   "v": "d17747d4522e4c3fb73aed8110f4df07"
+  },
+  "c06_anna_108s7jj": {
+   "s": 4.885,
+   "v": "d17747d4522e4c3fb73aed8110f4df07"
+  },
+  "c06_anna_rrsafh": {
+   "s": 3.971,
+   "v": "d17747d4522e4c3fb73aed8110f4df07"
+  },
+  "c06_anna_1nn2ojk": {
+   "s": 3.344,
+   "v": "d17747d4522e4c3fb73aed8110f4df07"
+  },
+  "c06_anna_kjgdk0": {
+   "s": 3.03,
+   "v": "d17747d4522e4c3fb73aed8110f4df07"
+  },
+  "c06_anna_1ngy96x": {
+   "s": 3.657,
+   "v": "d17747d4522e4c3fb73aed8110f4df07"
+  },
+  "c06_anna_i6ps50": {
+   "s": 4.545,
+   "v": "d17747d4522e4c3fb73aed8110f4df07"
+  },
+  "c06_anna_12wj8hk": {
+   "s": 3.056,
+   "v": "d17747d4522e4c3fb73aed8110f4df07"
+  },
+  "c06_anna_12icjq9": {
+   "s": 2.351,
+   "v": "d17747d4522e4c3fb73aed8110f4df07"
+  },
+  "c06_eastman_5e009": {
+   "s": 5.329,
+   "v": "8451cb6e7e204684973f172cc616ec20"
+  },
+  "c06_eastman_xswuez": {
+   "s": 2.403,
+   "v": "8451cb6e7e204684973f172cc616ec20"
+  },
+  "c06_eastman_1l29n97": {
+   "s": 5.512,
+   "v": "8451cb6e7e204684973f172cc616ec20"
+  },
+  "elder6_vgwlni": {
+   "s": 6.452,
+   "v": "389037d7d2824a97a110e54e43942c15"
+  },
+  "mose6_14etk60": {
+   "s": 3.5,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_1shicxy": {
+   "s": 3.657,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_1oxsrfp": {
+   "s": 3.918,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_1rq5dn1": {
+   "s": 1.228,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_ibonid": {
+   "s": 6.896,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_10pcfjz": {
+   "s": 4.859,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_1msnm89": {
+   "s": 4.989,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_71u4rg": {
+   "s": 3.944,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "mose6_1pscbtc": {
+   "s": 3.605,
+   "v": "2321552f1b0d4120b89e59a108bfa9d7"
+  },
+  "c06_ferris_1l75jp2": {
+   "s": 5.721,
+   "v": "7d40e797e1f244889948f815824b3f1b"
+  },
+  "c06_ferris_m28sx5": {
+   "s": 4.206,
+   "v": "7d40e797e1f244889948f815824b3f1b"
+  },
+  "c06_ferris_1y1ejpb": {
+   "s": 2.847,
+   "v": "7d40e797e1f244889948f815824b3f1b"
+  },
+  "c06_ferris_dv76rr": {
+   "s": 0.862,
+   "v": "7d40e797e1f244889948f815824b3f1b"
+  },
+  "c06_ferris_g42agy": {
+   "s": 2.09,
+   "v": "7d40e797e1f244889948f815824b3f1b"
+  },
+  "c06_ferris_uc5g0r": {
+   "s": 1.698,
+   "v": "7d40e797e1f244889948f815824b3f1b"
+  },
+  "c06_ferris_1eeapu3": {
+   "s": 1.985,
+   "v": "7d40e797e1f244889948f815824b3f1b"
+  },
+  "c06_redshirt_zjywls": {
+   "s": 4.702,
+   "v": "ecd89d70c7404c3dbde49bfdb218049a"
+  },
+  "c06_redshirt_mn1904": {
+   "s": 2.56,
+   "v": "ecd89d70c7404c3dbde49bfdb218049a"
+  },
+  "c06_redshirt_16xry0q": {
+   "s": 2.795,
+   "v": "ecd89d70c7404c3dbde49bfdb218049a"
+  },
+  "c06_lem_1qb9bfo": {
+   "s": 4.911,
+   "v": "bfd0b016a0ae47d0b39b7a2122559f2b"
+  },
+  "c06_lem_ydu65b": {
+   "s": 6.087,
+   "v": "bfd0b016a0ae47d0b39b7a2122559f2b"
+  },
+  "c06_lem_17jeq5r": {
+   "s": 5.616,
+   "v": "bfd0b016a0ae47d0b39b7a2122559f2b"
+  },
+  "c06_lem_wf60kg": {
+   "s": 5.251,
+   "v": "bfd0b016a0ae47d0b39b7a2122559f2b"
+  },
+  "c06_lem_1lufeyf": {
+   "s": 4.336,
+   "v": "bfd0b016a0ae47d0b39b7a2122559f2b"
+  },
+  "c06_lem_1hm1a2g": {
+   "s": 4.441,
+   "v": "bfd0b016a0ae47d0b39b7a2122559f2b"
+  },
+  "c06_lem_1u2pqnq": {
+   "s": 4.049,
+   "v": "bfd0b016a0ae47d0b39b7a2122559f2b"
+  },
+  "c06_lem_1owft9b": {
+   "s": 5.93,
+   "v": "bfd0b016a0ae47d0b39b7a2122559f2b"
+  },
+  "narrator_emu9sd": {
+   "s": 10.188,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1qgl8bq": {
+   "s": 8.542,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_panfre": {
+   "s": 4.18,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_owi028": {
+   "s": 7.367,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_17uga0u": {
+   "s": 12.095,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_dmxftn": {
+   "s": 7.889,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_9z1858": {
+   "s": 7.993,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_4ssepo": {
+   "s": 9.718,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_fxm97w": {
+   "s": 9.979,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1j7ejsh": {
+   "s": 3.814,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_gwmm2w": {
+   "s": 4.989,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_1erbk1b": {
+   "s": 9.352,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_4ytrkw": {
+   "s": 2.56,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_14kfznh": {
+   "s": 7.236,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "narrator_7oiz77": {
+   "s": 10.031,
+   "v": "e6600a4cca6e405ca8188e3eb1031630"
+  },
+  "hero_girl_blnqm1": {
+   "s": 1.463,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_8t7dxb": {
+   "s": 1.358,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_135sqk8": {
+   "s": 0.967,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_davsh3": {
+   "s": 1.881,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1haxpg2": {
+   "s": 1.228,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_x6uqyi": {
+   "s": 0.731,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_cw7fo1": {
+   "s": 2.795,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_c399d0": {
+   "s": 7.549,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_ficqil": {
+   "s": 1.306,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_4aigfd": {
+   "s": 2.952,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1ukcvl3": {
+   "s": 1.071,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1278bat": {
+   "s": 1.907,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_2xkuqe": {
+   "s": 0.94,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_sabx8a": {
+   "s": 1.228,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1c7yjb4": {
+   "s": 1.567,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1nhgyxj": {
+   "s": 1.985,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_jfaio5": {
+   "s": 1.358,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_vwtnrm": {
+   "s": 1.071,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_7wagzj": {
+   "s": 1.149,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1rwldpb": {
+   "s": 2.247,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_64lylk": {
+   "s": 1.254,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_169fquy": {
+   "s": 1.698,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1u60omi": {
+   "s": 1.28,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1me82w2": {
+   "s": 1.489,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_dc6y2b": {
+   "s": 3.318,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1odntd8": {
+   "s": 1.437,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1k7kt8e": {
+   "s": 1.358,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_8786d8": {
+   "s": 2.978,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_r9zqf0": {
+   "s": 1.437,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_18rbrxu": {
+   "s": 1.254,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1dk1s56": {
+   "s": 1.724,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_9gw6by": {
+   "s": 2.299,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_11hq8jn": {
+   "s": 1.176,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1gnkhon": {
+   "s": 2.273,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_yokpx6": {
+   "s": 2.168,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_o6y486": {
+   "s": 2.351,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_84lx7t": {
+   "s": 0.888,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_xfycg0": {
+   "s": 1.672,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_6kk6ia": {
+   "s": 0.862,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_wg7l2o": {
+   "s": 1.802,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1nby2pq": {
+   "s": 1.672,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_o4x223": {
+   "s": 2.952,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1r8zrgp": {
+   "s": 0.862,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1p61yv0": {
+   "s": 1.881,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1k9vbla": {
+   "s": 1.802,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_rdj7yg": {
+   "s": 1.541,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_ulj6z4": {
+   "s": 1.097,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_vc4yn0": {
+   "s": 0.967,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1eeon7b": {
+   "s": 1.411,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1s6gs7x": {
+   "s": 0.993,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_2w9pi0": {
+   "s": 1.646,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_ltqdd6": {
+   "s": 1.437,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1ilwhvh": {
+   "s": 1.306,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1g18pel": {
+   "s": 1.28,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1ieklh1": {
+   "s": 1.724,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_3ezsyu": {
+   "s": 1.071,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_16rxzez": {
+   "s": 1.176,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1bmjhzr": {
+   "s": 1.829,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1psofde": {
+   "s": 1.019,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1ojtxky": {
+   "s": 1.228,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1xeknm8": {
+   "s": 0.731,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_1jdv19j": {
+   "s": 2.952,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_nkwrf": {
+   "s": 2.064,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_9zbm4f": {
+   "s": 1.28,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_frxwtn": {
+   "s": 2.116,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_wlx7hm": {
+   "s": 1.515,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_girl_koj1r9": {
+   "s": 1.646,
+   "v": "f3a2b90078d54a65af4b95f63bc7798e"
+  },
+  "hero_boy_hdb1w1": {
+   "s": 1.149,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_16c4yo7": {
+   "s": 0.993,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_167t03k": {
+   "s": 0.758,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1xkzchr": {
+   "s": 1.541,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_2ld6vu": {
+   "s": 0.967,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1lbijjm": {
+   "s": 0.601,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_ilggzd": {
+   "s": 2.325,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_a1xgbg": {
+   "s": 6.4,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_138nget": {
+   "s": 0.914,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_4ppvup": {
+   "s": 2.534,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_nl1xqn": {
+   "s": 0.653,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_8rhy8d": {
+   "s": 1.646,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_xajbsu": {
+   "s": 0.81,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_62tzwy": {
+   "s": 0.993,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1ynqm0": {
+   "s": 1.332,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1blmhz3": {
+   "s": 1.62,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1fpx2bx": {
+   "s": 1.176,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_aj5ut6": {
+   "s": 0.967,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1nydnqf": {
+   "s": 1.071,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_vd6ft3": {
+   "s": 1.698,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1x91sy8": {
+   "s": 1.045,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_hbr3ea": {
+   "s": 1.306,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_ghi8oy": {
+   "s": 1.045,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_14qq36y": {
+   "s": 1.306,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1bxp4p7": {
+   "s": 2.56,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_g5x4jo": {
+   "s": 1.149,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1vao6za": {
+   "s": 1.149,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1p8hx9g": {
+   "s": 2.664,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_ungcac": {
+   "s": 1.306,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_8aijoa": {
+   "s": 1.097,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_16we5aa": {
+   "s": 1.332,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1hjmf3a": {
+   "s": 1.959,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_ifvmzv": {
+   "s": 1.045,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1nwsh9b": {
+   "s": 1.933,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_6jzofm": {
+   "s": 1.907,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1f0dyhq": {
+   "s": 1.959,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_173ka29": {
+   "s": 0.731,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1bmksc8": {
+   "s": 1.411,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_ccd4tm": {
+   "s": 0.731,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1bpd5yg": {
+   "s": 1.567,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_qiglcm": {
+   "s": 1.62,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_c5u4z7": {
+   "s": 2.586,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1nv7o35": {
+   "s": 0.705,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_24f24k": {
+   "s": 1.672,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_an2w86": {
+   "s": 1.411,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1gvi58g": {
+   "s": 1.358,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1lmo208": {
+   "s": 0.967,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_hlciw4": {
+   "s": 0.888,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_15m0ljj": {
+   "s": 1.306,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_123buxx": {
+   "s": 0.81,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1o6whww": {
+   "s": 1.567,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1yma5uq": {
+   "s": 1.254,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1lbk4p1": {
+   "s": 1.045,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_jv5plh": {
+   "s": 1.071,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1c0fsjx": {
+   "s": 1.541,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_6otge": {
+   "s": 0.888,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_7rvgqr": {
+   "s": 0.862,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1grm0kv": {
+   "s": 1.437,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_e9kpju": {
+   "s": 0.731,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_17uvafe": {
+   "s": 0.993,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_3pt6e0": {
+   "s": 0.731,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_5p12an": {
+   "s": 2.534,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_d2nm43": {
+   "s": 1.62,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_1265ft3": {
+   "s": 0.967,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_13lv0tv": {
+   "s": 1.855,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_c3sarm": {
+   "s": 1.176,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "hero_boy_3xl2gd": {
+   "s": 1.228,
+   "v": "02e950ce577d4f008a2dfb4782789a3a"
+  },
+  "townsfolk_dww8pj": {
+   "s": 5.016,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_12ujrr5": {
+   "s": 1.358,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_1r49o1r": {
+   "s": 2.09,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_1y5ufep": {
+   "s": 3.918,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_19fru9f": {
+   "s": 1.829,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_1fk93ai": {
+   "s": 2.168,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_13p880d": {
+   "s": 3.866,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_59oht9": {
+   "s": 1.384,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "c10_agent_11c31mq": {
+   "s": 5.512,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "c10_agent_160f212": {
+   "s": 6.557,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "c10_agent_4j9hsb": {
+   "s": 5.512,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "c10_agent_916thg": {
+   "s": 4.519,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "c10_agent_i2fjlq": {
+   "s": 3.631,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "c10_agent_16mr7yo": {
+   "s": 4.336,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "elder7_590x92": {
+   "s": 6.165,
+   "v": "91d813464d5c425e911b4746fb649349"
+  },
+  "elder7_1k8wxyq": {
+   "s": 5.512,
+   "v": "91d813464d5c425e911b4746fb649349"
+  },
+  "elder7_12u177g": {
+   "s": 2.769,
+   "v": "91d813464d5c425e911b4746fb649349"
+  },
+  "elder7_utg2pj": {
+   "s": 4.31,
+   "v": "91d813464d5c425e911b4746fb649349"
+  },
+  "elder7_163sb4c": {
+   "s": 2.586,
+   "v": "91d813464d5c425e911b4746fb649349"
+  },
+  "elder7_n3wypw": {
+   "s": 2.586,
+   "v": "91d813464d5c425e911b4746fb649349"
+  },
+  "elder7_18876ka": {
+   "s": 7.706,
+   "v": "91d813464d5c425e911b4746fb649349"
+  },
+  "elder7_ksxhtg": {
+   "s": 6.374,
+   "v": "91d813464d5c425e911b4746fb649349"
+  },
+  "elder7_17pf2k7": {
+   "s": 2.9,
+   "v": "91d813464d5c425e911b4746fb649349"
+  },
+  "elder7_1thx1n2": {
+   "s": 6.766,
+   "v": "91d813464d5c425e911b4746fb649349"
+  },
+  "elder7_z22s59": {
+   "s": 1.724,
+   "v": "91d813464d5c425e911b4746fb649349"
+  },
+  "c07_orville_11k9mil": {
+   "s": 5.381,
+   "v": "ce9db9be1ecb4c8a832802626864595d"
+  },
+  "c07_orville_3qrq05": {
+   "s": 1.802,
+   "v": "ce9db9be1ecb4c8a832802626864595d"
+  },
+  "c07_orville_1ava4a0": {
+   "s": 4.702,
+   "v": "ce9db9be1ecb4c8a832802626864595d"
+  },
+  "townsfolk_125zh45": {
+   "s": 2.508,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_19g68ka": {
+   "s": 1.75,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_y5b8n5": {
+   "s": 1.646,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_1rlyq3l": {
+   "s": 3.37,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_1e6i4e9": {
+   "s": 1.75,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_16z922i": {
+   "s": 1.959,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_c1xt89": {
+   "s": 1.541,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_ougzyu": {
+   "s": 2.351,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_1nsq13s": {
+   "s": 2.194,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_8iusek": {
+   "s": 2.56,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_veaynz": {
+   "s": 1.62,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_1tndgwp": {
+   "s": 2.377,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_1mz2w2n": {
+   "s": 1.228,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_gwfxy2": {
+   "s": 2.011,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_1kmv8r6": {
+   "s": 2.612,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_qmeugj": {
+   "s": 2.247,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_10n9qwr": {
+   "s": 2.116,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_1y8ss98": {
+   "s": 1.802,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_1ij0ryh": {
+   "s": 2.168,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_18s96q1": {
+   "s": 1.489,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_1bygxjc": {
+   "s": 1.672,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_1s1v9m8": {
+   "s": 1.593,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_1nj1gve": {
+   "s": 0.888,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_1iae1le": {
+   "s": 1.881,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_14ayq0g": {
+   "s": 3.082,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_6wu0an": {
+   "s": 3.657,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_jg4rmz": {
+   "s": 2.9,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_13t7ibh": {
+   "s": 2.586,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_h265bm": {
+   "s": 1.75,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_1666enm": {
+   "s": 2.168,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_1tg08cu": {
+   "s": 0.731,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_xx6yul": {
+   "s": 4.284,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_u0v52h": {
+   "s": 1.541,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_1v0w6bh": {
+   "s": 3.762,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_1ka3i5i": {
+   "s": 3.736,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_177a5xx": {
+   "s": 3.03,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_1czwrnr": {
+   "s": 1.202,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_1ea0y3h": {
+   "s": 1.097,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_1ae7q0b": {
+   "s": 4.389,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_16xlrpq": {
+   "s": 0.836,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_joae3f": {
+   "s": 1.437,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_724opa": {
+   "s": 2.22,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_oydlug": {
+   "s": 4.519,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_6ee9pv": {
+   "s": 4.519,
+   "v": "274434b3256f4e4cb35f8fc9fd54c1b8"
+  },
+  "townsfolk_f_1jdwsby": {
+   "s": 2.351,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_oplvnb": {
+   "s": 1.646,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_3mpkng": {
+   "s": 1.567,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_19rkur4": {
+   "s": 3.03,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_1yaxgcm": {
+   "s": 1.567,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_y8ytu3": {
+   "s": 1.776,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_kt92b2": {
+   "s": 1.437,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_1uduihf": {
+   "s": 2.22,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_fkemt5": {
+   "s": 2.038,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_1233uvl": {
+   "s": 2.273,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_5or6uu": {
+   "s": 1.515,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_1lqy3gc": {
+   "s": 2.247,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_eyuvhk": {
+   "s": 1.228,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_1cizpdh": {
+   "s": 1.855,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_13mdiyj": {
+   "s": 2.429,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_kvcrma": {
+   "s": 2.142,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_1gn80qa": {
+   "s": 1.802,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_1rthkqj": {
+   "s": 1.672,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_1fjujo6": {
+   "s": 2.038,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_kdnxaq": {
+   "s": 1.228,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_84sayx": {
+   "s": 1.698,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_2cvtbv": {
+   "s": 1.541,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_1159t01": {
+   "s": 0.784,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_sni727": {
+   "s": 1.672,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_m5wjjv": {
+   "s": 2.873,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_pdk2w3": {
+   "s": 2.403,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_xvc72f": {
+   "s": 3.161,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_139clj1": {
+   "s": 2.09,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_livg63": {
+   "s": 2.377,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_kg4n4y": {
+   "s": 2.351,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_1m4nhmc": {
+   "s": 3.056,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_1o8uyxt": {
+   "s": 2.821,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_1ucn69d": {
+   "s": 3.631,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_p6kpzx": {
+   "s": 0.967,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_1fuoh26": {
+   "s": 4.101,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_15yrrab": {
+   "s": 2.482,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_7f8hg1": {
+   "s": 2.429,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_2v5b1n": {
+   "s": 3.109,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_qzei2z": {
+   "s": 2.952,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_1jckeul": {
+   "s": 3.187,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "townsfolk_f_7goqyt": {
+   "s": 1.567,
+   "v": "a07450a60b8f453e86ef62391f2b9226"
+  },
+  "c07_daniels_1t0ur3b": {
+   "s": 4.78,
+   "v": "2091911675124249a73d321664ef94a7"
+  },
+  "c07_daniels_ociovn": {
+   "s": 5.695,
+   "v": "2091911675124249a73d321664ef94a7"
+  },
+  "c07_daniels_1yqrwqj": {
+   "s": 3.971,
+   "v": "2091911675124249a73d321664ef94a7"
+  },
+  "c07_daniels_1j4tvfu": {
+   "s": 3.866,
+   "v": "2091911675124249a73d321664ef94a7"
+  },
+  "c07_daniels_ld31or": {
+   "s": 6.191,
+   "v": "2091911675124249a73d321664ef94a7"
+  },
+  "c07_daniels_ogyhnv": {
+   "s": 5.198,
+   "v": "2091911675124249a73d321664ef94a7"
+  },
+  "c07_daniels_1git060": {
+   "s": 4.336,
+   "v": "2091911675124249a73d321664ef94a7"
+  },
+  "c07_daniels_st7ewx": {
+   "s": 5.224,
+   "v": "2091911675124249a73d321664ef94a7"
+  },
+  "c07_daniels_11byquk": {
+   "s": 2.612,
+   "v": "2091911675124249a73d321664ef94a7"
+  },
+  "c07_daniels_xz0iog": {
+   "s": 2.769,
+   "v": "2091911675124249a73d321664ef94a7"
+  },
+  "mose7_1e07tnn": {
+   "s": 5.486,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "mose7_ph7xad": {
+   "s": 3.788,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "mose7_cmwukk": {
+   "s": 1.907,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "mose7_o6i2l5": {
+   "s": 4.676,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "mose7_l1zjjp": {
+   "s": 3.736,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "mose7_x25xc3": {
+   "s": 4.859,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "mose7_hui3n1": {
+   "s": 1.463,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "mose7_1k5iusq": {
+   "s": 2.717,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "mose7_1bxypsv": {
+   "s": 5.146,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "mose7_cblkmx": {
+   "s": 1.411,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "mose7_19fcvuv": {
+   "s": 2.691,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "mose7_ggs1a0": {
+   "s": 2.612,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "mose7_1hg3fjm": {
+   "s": 2.717,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "mose7_103pm0o": {
+   "s": 1.646,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "mose7_8542n9": {
+   "s": 2.22,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "mose7_13zf4ka": {
+   "s": 2.821,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "mose7_t5jk5b": {
+   "s": 3.527,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "mose7_4cse7i": {
+   "s": 2.978,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "mose7_u8ypmm": {
+   "s": 2.691,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "mose7_1y9z4k": {
+   "s": 4.728,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "mose7_duzra0": {
+   "s": 3.683,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "mose7_sm2agy": {
+   "s": 5.695,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "mose7_ttydnd": {
+   "s": 4.754,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "mose7_cfiz65": {
+   "s": 2.952,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "mose7_1gzjzau": {
+   "s": 3.474,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "mose7_2kvwq3": {
+   "s": 1.62,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "mose7_1q9yju8": {
+   "s": 1.254,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "mose7_1lkox47": {
+   "s": 1.228,
+   "v": "9fa4b7a1b67446b48208f2f5d4bcd8da"
+  },
+  "c07_haskins_dvpm0q": {
+   "s": 6.217,
+   "v": "436e18ba1f1d413ea92fac27b03f4214"
+  },
+  "c07_haskins_1v0qq2r": {
+   "s": 3.527,
+   "v": "436e18ba1f1d413ea92fac27b03f4214"
+  },
+  "c07_haskins_15q1vwc": {
+   "s": 1.567,
+   "v": "436e18ba1f1d413ea92fac27b03f4214"
+  }
+ }
+}

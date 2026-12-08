@@ -1,0 +1,1 @@
+import{at as e,lt as t}from"./three.core-D4Dc2BAo.js";var n=new e({vertexColors:!0});n.color.setScalar(2.4);var r={plastic:new t({vertexColors:!0,roughness:.36,metalness:0}),metal:new t({vertexColors:!0,roughness:.26,metalness:.85}),glass:new t({vertexColors:!0,roughness:.08,metalness:.1,transparent:!0,opacity:.55,depthWrite:!1}),glow:n};export{r as t};
